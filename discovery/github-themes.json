@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-03T06:02:18Z",
+ "generated_at": "2026-12-04T06:42:44Z",
  "truncated": false,
  "themes": [
   {
@@ -249,7 +249,7 @@
    "requires_php": "7.4",
    "short_description": "MDx - Material Design WordPress Theme",
    "slug": "yrccondor--mdx",
-   "stars": 1003,
+   "stars": 1002,
    "tags": [
     "material-design",
     "php"
@@ -279,7 +279,7 @@
    "requires_php": "7.4",
    "short_description": "**ARCHIVED**: A blank WordPress theme built with Foundation 6, giving you all the power and flexibility you need to build complex, mobile friendly web",
    "slug": "JeremyEnglert--JointsWP",
-   "stars": 837,
+   "stars": 836,
    "tags": [
     "blank-wordpress-theme"
    ],
@@ -1228,15 +1228,10 @@
    "version": "3.1.1"
   },
   {
-   "slug": "ItalyStrap--italystrap",
-   "name": "ItalyStrap",
-   "version": "3.0.5",
    "author": "<a href=\"https://github.com/ItalyStrap\">ItalyStrap</a>",
    "author_profile": "https://github.com/ItalyStrap",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
+   "build": "release-asset",
+   "default_branch": "master",
    "description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
    "download_url": "https://github.com/ItalyStrap/italystrap/releases/download/3.0.5/ItalyStrap.3.0.5.zip",
    "homepage": "https://github.com/ItalyStrap/italystrap",
@@ -1244,18 +1239,23 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-03 03:21:50",
+   "name": "ItalyStrap",
+   "provider": "github",
+   "pushed_at": "2026-12-03T03:21:50Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
+   "slug": "ItalyStrap--italystrap",
+   "stars": 49,
    "tags": [
     "wordpress",
     "wordpress-theme-framework"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "stars": 49,
-   "pushed_at": "2026-12-03T03:21:50Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "master"
+   "version": "3.0.5"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1592,15 +1592,10 @@
    "version": "1.0.0"
   },
   {
-   "slug": "vapvarun--buddyx",
-   "name": "BuddyX",
-   "version": "5.3.1",
    "author": "<a href=\"https://github.com/vapvarun\">vapvarun</a>",
    "author_profile": "https://github.com/vapvarun",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "Free Theme for BuddyPress, LearnDash, LifterLMS, LearnPress, TutorLMS & BuddyBoss Platform - BuddyX ( AVAILABLE AT WORDPRESS.ORG )",
+   "build": "release-asset",
+   "default_branch": "master",
    "description": "Free Theme for BuddyPress, LearnDash, LifterLMS, LearnPress, TutorLMS & BuddyBoss Platform - BuddyX ( AVAILABLE AT WORDPRESS.ORG )",
    "download_url": "https://github.com/vapvarun/buddyx/releases/download/v5.3.1/buddyx-5.3.1.zip",
    "homepage": "https://github.com/vapvarun/buddyx",
@@ -1608,6 +1603,14 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-02 17:11:37",
+   "name": "BuddyX",
+   "provider": "github",
+   "pushed_at": "2026-12-02T17:11:37Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Free Theme for BuddyPress, LearnDash, LifterLMS, LearnPress, TutorLMS & BuddyBoss Platform - BuddyX ( AVAILABLE AT WORDPRESS.ORG )",
+   "slug": "vapvarun--buddyx",
+   "stars": 29,
    "tags": [
     "2021",
     "buddyboss-platform",
@@ -1618,14 +1621,11 @@
     "lifterlms",
     "tutorlms"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "stars": 29,
-   "pushed_at": "2026-12-02T17:11:37Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "master"
+   "version": "5.3.1"
   },
   {
    "author": "<a href=\"https://github.com/jdmdigital\">jdmdigital</a>",
