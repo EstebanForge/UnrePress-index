@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-05T15:01:05Z",
+ "generated_at": "2026-12-06T15:00:26Z",
  "truncated": false,
  "plugins": [
   {
@@ -52,7 +52,7 @@
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-05 03:47:05",
+   "last_updated": "2026-12-06 13:46:17",
    "tags": [
     "hacktoberfest",
     "js",
@@ -65,7 +65,7 @@
     "wordpress-plugin"
    ],
    "stars": 1861,
-   "pushed_at": "2026-12-05T03:47:05Z",
+   "pushed_at": "2026-12-06T13:46:17Z",
    "provider": "github",
    "build": "tag-archive",
    "default_branch": "trunk"
@@ -108,15 +108,10 @@
    "version": "6.8.12"
   },
   {
-   "slug": "benbalter--wordpress-static-site-exporter",
-   "name": "Static Site Exporter",
-   "version": "4.6.1",
    "author": "<a href=\"https://github.com/benbalter\">benbalter</a>",
    "author_profile": "https://github.com/benbalter",
-   "requires": "6.4",
-   "tested": "6.7",
-   "requires_php": "8.2",
-   "short_description": "WordPress plugin to export posts, pages & metadata to Markdown + YAML for Jekyll, Hugo, or any static site generator",
+   "build": "tag-archive",
+   "default_branch": "main",
    "description": "WordPress plugin to export posts, pages & metadata to Markdown + YAML for Jekyll, Hugo, or any static site generator",
    "download_url": "https://codeload.github.com/benbalter/wordpress-static-site-exporter/zip/refs/tags/v4.6.1",
    "homepage": "https://github.com/benbalter/wordpress-static-site-exporter",
@@ -124,6 +119,14 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-05 02:33:22",
+   "name": "Static Site Exporter",
+   "provider": "github",
+   "pushed_at": "2026-12-05T02:33:22Z",
+   "requires": "6.4",
+   "requires_php": "8.2",
+   "short_description": "WordPress plugin to export posts, pages & metadata to Markdown + YAML for Jekyll, Hugo, or any static site generator",
+   "slug": "benbalter--wordpress-static-site-exporter",
+   "stars": 1081,
    "tags": [
     "blog-migration",
     "github-pages",
@@ -139,14 +142,11 @@
     "wordpress-to-markdown",
     "wp-cli"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 1081,
-   "pushed_at": "2026-12-05T02:33:22Z",
-   "provider": "github",
-   "build": "tag-archive",
-   "default_branch": "main"
+   "version": "4.6.1"
   },
   {
    "author": "<a href=\"https://github.com/awesomemotive\">awesomemotive</a>",
@@ -182,15 +182,10 @@
    "version": "3.7.3"
   },
   {
-   "slug": "msrbuilds--elementor-mcp",
-   "name": "EMCP Tools",
-   "version": "3.23.0",
    "author": "<a href=\"https://github.com/msrbuilds\">msrbuilds</a>",
    "author_profile": "https://github.com/msrbuilds",
-   "requires": "6.9",
-   "tested": "6.7",
-   "requires_php": "8.1",
-   "short_description": "WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating your site. Availability depends on",
+   "build": "release-asset",
+   "default_branch": "main",
    "description": "WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating your site. Availability depends on installed integrations and enabled tools.",
    "download_url": "https://github.com/msrbuilds/elementor-mcp/releases/download/v3.23.0/emcp-tools-3.23.0.zip",
    "homepage": "https://github.com/msrbuilds/elementor-mcp",
@@ -198,19 +193,24 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-05 13:01:29",
+   "name": "EMCP Tools",
+   "provider": "github",
+   "pushed_at": "2026-12-05T13:01:29Z",
+   "requires": "6.9",
+   "requires_php": "8.1",
+   "short_description": "WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating your site. Availability depends on",
+   "slug": "msrbuilds--elementor-mcp",
+   "stars": 778,
    "tags": [
     "elementor",
     "mcp-server",
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 778,
-   "pushed_at": "2026-12-05T13:01:29Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "main"
+   "version": "3.23.0"
   },
   {
    "slug": "10up--classifai",
@@ -228,7 +228,7 @@
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-05 06:58:58",
+   "last_updated": "2026-12-05 22:06:39",
    "tags": [
     "ai",
     "artificial-intelligence",
@@ -248,7 +248,7 @@
     "wordpress-plugin"
    ],
    "stars": 714,
-   "pushed_at": "2026-12-05T06:58:58Z",
+   "pushed_at": "2026-12-05T22:06:39Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "develop"
@@ -502,15 +502,10 @@
    "version": "2.0.1"
   },
   {
-   "slug": "gocodebox--lifterlms",
-   "name": "LifterLMS",
-   "version": "11.1.2",
    "author": "<a href=\"https://github.com/gocodebox\">gocodebox</a>",
    "author_profile": "https://github.com/gocodebox",
-   "requires": "5.9",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "LifterLMS, a WordPress LMS Solution: Easily create, sell, and protect engaging online courses.",
+   "build": "release-asset",
+   "default_branch": "trunk",
    "description": "LifterLMS, a WordPress LMS Solution: Easily create, sell, and protect engaging online courses.",
    "download_url": "https://github.com/gocodebox/lifterlms/releases/download/11.1.2/lifterlms-11.1.2.zip",
    "homepage": "https://github.com/gocodebox/lifterlms",
@@ -518,6 +513,14 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-05 12:03:51",
+   "name": "LifterLMS",
+   "provider": "github",
+   "pushed_at": "2026-12-05T12:03:51Z",
+   "requires": "5.9",
+   "requires_php": "7.4",
+   "short_description": "LifterLMS, a WordPress LMS Solution: Easily create, sell, and protect engaging online courses.",
+   "slug": "gocodebox--lifterlms",
+   "stars": 211,
    "tags": [
     "elearning",
     "hacktoberfest",
@@ -528,15 +531,12 @@
     "php",
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wp-plugin",
     "wordpress-plugin"
    ],
-   "stars": 211,
-   "pushed_at": "2026-12-05T12:03:51Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "trunk"
+   "version": "11.1.2"
   },
   {
    "author": "<a href=\"https://github.com/KevinBatdorf\">KevinBatdorf</a>",
@@ -573,35 +573,35 @@
    "version": "1.28.0"
   },
   {
+   "slug": "hyyan--woo-poly-integration",
+   "name": "Hyyan Integration for WooCommerce and Polylang",
+   "version": "1.7.1",
    "author": "<a href=\"https://github.com/hyyan\">hyyan</a>",
    "author_profile": "https://github.com/hyyan",
-   "build": "release-asset",
-   "default_branch": "main",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "8.3",
+   "short_description": "Multilingual WooCommerce stores with Polylang. Translate products, synchronize stock, and keep carts consistent across languages.",
    "description": "Multilingual WooCommerce stores with Polylang. Translate products, synchronize stock, and keep carts consistent across languages.",
    "download_url": "https://github.com/hyyan/woo-poly-integration/releases/download/1.7.1/woo-poly-integration.zip",
    "homepage": "https://github.com/hyyan/woo-poly-integration",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-02 19:18:02",
-   "name": "Hyyan Integration for WooCommerce and Polylang",
-   "provider": "github",
-   "pushed_at": "2026-12-02T19:18:02Z",
-   "requires": "6.0",
-   "requires_php": "8.3",
-   "short_description": "Multilingual WooCommerce stores with Polylang. Translate products, synchronize stock, and keep carts consistent across languages.",
-   "slug": "hyyan--woo-poly-integration",
-   "stars": 189,
+   "last_updated": "2026-12-05 19:57:56",
    "tags": [
     "php",
     "polylang",
     "woocommerce"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "1.7.1"
+   "stars": 189,
+   "pushed_at": "2026-12-05T19:57:56Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "main"
   },
   {
    "author": "<a href=\"https://github.com/kovshenin\">kovshenin</a>",
@@ -791,15 +791,10 @@
    "version": "2.5.1"
   },
   {
-   "slug": "pantheon-systems--solr-power",
-   "name": "Solr Power",
-   "version": "2.6.0",
    "author": "<a href=\"https://github.com/pantheon-systems\">pantheon-systems</a>",
    "author_profile": "https://github.com/pantheon-systems",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "A WordPress plugin to connect to Pantheon's Apache Solr search infrastructure, or your own!",
+   "build": "tag-archive",
+   "default_branch": "main",
    "description": "A WordPress plugin to connect to Pantheon's Apache Solr search infrastructure, or your own!",
    "download_url": "https://codeload.github.com/pantheon-systems/solr-power/zip/refs/tags/2.6.0",
    "homepage": "https://github.com/pantheon-systems/solr-power",
@@ -807,19 +802,24 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-04 20:46:49",
+   "name": "Solr Power",
+   "provider": "github",
+   "pushed_at": "2026-12-04T20:46:49Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A WordPress plugin to connect to Pantheon's Apache Solr search infrastructure, or your own!",
+   "slug": "pantheon-systems--solr-power",
+   "stars": 132,
    "tags": [
     "apachesolr",
     "solr",
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 132,
-   "pushed_at": "2026-12-04T20:46:49Z",
-   "provider": "github",
-   "build": "tag-archive",
-   "default_branch": "main"
+   "version": "2.6.0"
   },
   {
    "author": "<a href=\"https://github.com/vuefront\">vuefront</a>",
@@ -886,7 +886,7 @@
    "requires_php": "7.4",
    "short_description": "Privacy-friendly, cookieless analytics plugin for WordPress. A Google Analytics alternative with visitors, traffic sources and UTM campaigns, all stor",
    "slug": "wp-statistics--wp-statistics",
-   "stars": 129,
+   "stars": 130,
    "tags": [
     "analytics",
     "campaign-tracking",
@@ -1468,6 +1468,36 @@
    "version": "1.6.1"
   },
   {
+   "author": "<a href=\"https://github.com/WPManageNinja\">WPManageNinja</a>",
+   "author_profile": "https://github.com/WPManageNinja",
+   "build": "release-asset",
+   "default_branch": "master",
+   "description": "The High-Performance File Based Code Snippet Plugin for WP",
+   "download_url": "https://github.com/WPManageNinja/easy-code-manager/releases/download/10.56/easy-code-manager.10.56.1.zip",
+   "homepage": "https://github.com/WPManageNinja/easy-code-manager",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-11-26 21:24:47",
+   "name": "Fluent Snippets",
+   "provider": "github",
+   "pushed_at": "2026-11-26T21:24:47Z",
+   "requires": "6.0",
+   "requires_php": "7.3",
+   "short_description": "The High-Performance File Based Code Snippet Plugin for WP",
+   "slug": "WPManageNinja--easy-code-manager",
+   "stars": 74,
+   "tags": [
+    "wordpress",
+    "wordpress-development"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "10.56.0"
+  },
+  {
    "author": "<a href=\"https://github.com/DotCamp\">DotCamp</a>",
    "author_profile": "https://github.com/DotCamp",
    "build": "tag-archive",
@@ -1496,36 +1526,6 @@
     "wordpress-plugin"
    ],
    "version": "1.0.4"
-  },
-  {
-   "author": "<a href=\"https://github.com/WPManageNinja\">WPManageNinja</a>",
-   "author_profile": "https://github.com/WPManageNinja",
-   "build": "release-asset",
-   "default_branch": "master",
-   "description": "The High-Performance File Based Code Snippet Plugin for WP",
-   "download_url": "https://github.com/WPManageNinja/easy-code-manager/releases/download/10.56/easy-code-manager.10.56.1.zip",
-   "homepage": "https://github.com/WPManageNinja/easy-code-manager",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-11-26 21:24:47",
-   "name": "Fluent Snippets",
-   "provider": "github",
-   "pushed_at": "2026-11-26T21:24:47Z",
-   "requires": "6.0",
-   "requires_php": "7.3",
-   "short_description": "The High-Performance File Based Code Snippet Plugin for WP",
-   "slug": "WPManageNinja--easy-code-manager",
-   "stars": 73,
-   "tags": [
-    "wordpress",
-    "wordpress-development"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "10.56.0"
   },
   {
    "author": "<a href=\"https://github.com/godaddy\">godaddy</a>",
@@ -1560,25 +1560,22 @@
    "version": "2.2.6"
   },
   {
+   "slug": "maxi-blocks--maxi-blocks",
+   "name": "MaxiBlocks",
+   "version": "2.2.3",
    "author": "<a href=\"https://github.com/maxi-blocks\">maxi-blocks</a>",
    "author_profile": "https://github.com/maxi-blocks",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.3",
+   "tested": "6.7",
+   "requires_php": "8.0",
+   "short_description": "Fast-styling web templates for professional site creators. Build better, launch faster.",
    "description": "Fast-styling web templates for professional site creators. Build better, launch faster.",
    "download_url": "https://github.com/maxi-blocks/maxi-blocks/releases/download/v2.2.3/maxi-blocks-2-2-3.zip",
    "homepage": "https://github.com/maxi-blocks/maxi-blocks",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-02 07:20:50",
-   "name": "MaxiBlocks",
-   "provider": "github",
-   "pushed_at": "2026-12-02T07:20:50Z",
-   "requires": "6.3",
-   "requires_php": "8.0",
-   "short_description": "Fast-styling web templates for professional site creators. Build better, launch faster.",
-   "slug": "maxi-blocks--maxi-blocks",
-   "stars": 71,
+   "last_updated": "2026-12-06 13:12:47",
    "tags": [
     "gutenberg-blocks",
     "gutenberg-compatible",
@@ -1598,11 +1595,14 @@
     "wordpress",
     "wordpress-development"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "2.2.3"
+   "stars": 71,
+   "pushed_at": "2026-12-06T13:12:47Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/Pierre-Lannoy\">Pierre-Lannoy</a>",
@@ -1644,47 +1644,42 @@
    "version": "4.8.0"
   },
   {
+   "slug": "Parsely--wp-parsely",
+   "name": "Parse.ly",
+   "version": "3.26.1",
    "author": "<a href=\"https://github.com/Parsely\">Parsely</a>",
    "author_profile": "https://github.com/Parsely",
-   "build": "release-asset",
-   "default_branch": "develop",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "The official WordPress plugin for Parse.ly - makes it a snap to add the required tracking code to enable Parse.ly on your WordPress site.",
    "description": "The official WordPress plugin for Parse.ly - makes it a snap to add the required tracking code to enable Parse.ly on your WordPress site.",
    "download_url": "https://github.com/Parsely/wp-parsely/releases/download/3.26.1/wp-parsely.zip",
    "homepage": "https://github.com/Parsely/wp-parsely",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-01 01:53:09",
-   "name": "Parse.ly",
-   "provider": "github",
-   "pushed_at": "2026-12-01T01:53:09Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "The official WordPress plugin for Parse.ly - makes it a snap to add the required tracking code to enable Parse.ly on your WordPress site.",
-   "slug": "Parsely--wp-parsely",
-   "stars": 67,
+   "last_updated": "2026-12-05 21:56:59",
    "tags": [
     "analytics",
     "parsely",
     "wordpress",
     "wpvip-plugin"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "3.26.1"
+   "stars": 67,
+   "pushed_at": "2026-12-05T21:56:59Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "develop"
   },
   {
-   "slug": "gobuildwp--wordpress-mcp-ai-gobuildwp",
-   "name": "GoBuildWP",
-   "version": "1.24.0",
    "author": "<a href=\"https://github.com/gobuildwp\">gobuildwp</a>",
    "author_profile": "https://github.com/gobuildwp",
-   "requires": "6.9",
-   "tested": "6.7",
-   "requires_php": "8.0",
-   "short_description": "GoBuildWP (formerly WPPilot): WordPress MCP server & AI agent for ChatGPT, Claude, Cursor, Codex. Build and edit sites in Elementor and Gutenberg, run",
+   "build": "release-asset",
+   "default_branch": "main",
    "description": "GoBuildWP (formerly WPPilot): WordPress MCP server & AI agent for ChatGPT, Claude, Cursor, Codex. Build and edit sites in Elementor and Gutenberg, run SEO, PageSpeed, safe updates, maintenance mode, redirects, backups and security, many sites via GoBuildWP Cloud. Human approval, undo, audit log. Free core; Pro adds WooCommerce and more builders.",
    "download_url": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp/releases/download/v1.24.0/gobuildwp.zip",
    "homepage": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp",
@@ -1692,6 +1687,14 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-05 14:44:41",
+   "name": "GoBuildWP",
+   "provider": "github",
+   "pushed_at": "2026-12-05T14:44:41Z",
+   "requires": "6.9",
+   "requires_php": "8.0",
+   "short_description": "GoBuildWP (formerly WPPilot): WordPress MCP server & AI agent for ChatGPT, Claude, Cursor, Codex. Build and edit sites in Elementor and Gutenberg, run",
+   "slug": "gobuildwp--wordpress-mcp-ai-gobuildwp",
+   "stars": 66,
    "tags": [
     "ai-agent",
     "ai-website-builder",
@@ -1713,44 +1716,41 @@
     "wordpress-seo",
     "wordpress-updates"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 66,
-   "pushed_at": "2026-12-05T14:44:41Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "main"
+   "version": "1.24.0"
   },
   {
+   "slug": "mukhortov--HESH-WordPress-Plugin",
+   "name": "HTML Editor Syntax Highlighter",
+   "version": "3.0.0",
    "author": "<a href=\"https://github.com/mukhortov\">mukhortov</a>",
    "author_profile": "https://github.com/mukhortov",
-   "build": "tag-archive",
-   "default_branch": "master",
+   "requires": "6.5",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "WordPress plugin that adds syntax highlighting to the Post/Page HTML editor",
    "description": "WordPress plugin that adds syntax highlighting to the Post/Page HTML editor",
    "download_url": "https://codeload.github.com/mukhortov/HESH-WordPress-Plugin/zip/refs/tags/v3.0.0",
    "homepage": "https://github.com/mukhortov/HESH-WordPress-Plugin",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-01 19:11:25",
-   "name": "HTML Editor Syntax Highlighter",
-   "provider": "github",
-   "pushed_at": "2026-12-01T19:11:25Z",
-   "requires": "6.5",
-   "requires_php": "7.4",
-   "short_description": "WordPress plugin that adds syntax highlighting to the Post/Page HTML editor",
-   "slug": "mukhortov--HESH-WordPress-Plugin",
-   "stars": 65,
+   "last_updated": "2026-12-05 16:06:09",
    "tags": [
     "wordpress",
     "wordpress-development"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "3.0.0"
+   "stars": 65,
+   "pushed_at": "2026-12-05T16:06:09Z",
+   "provider": "github",
+   "build": "tag-archive",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/kognetiks\">kognetiks</a>",
@@ -1910,36 +1910,6 @@
    "version": "1.2.0"
   },
   {
-   "author": "<a href=\"https://github.com/richtabor\">richtabor</a>",
-   "author_profile": "https://github.com/richtabor",
-   "build": "release-asset",
-   "default_branch": "main",
-   "description": "A WordPress block to add a toggle between light and dark mode on a site.",
-   "download_url": "https://github.com/richtabor/dark-mode-toggle-block/releases/download/v1.0.5/dark-mode-toggle-block.zip",
-   "homepage": "https://github.com/richtabor/dark-mode-toggle-block",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2025-12-01 16:35:56",
-   "name": "Dark Mode Toggle Block",
-   "provider": "github",
-   "pushed_at": "2025-12-01T16:35:56Z",
-   "requires": "6.4",
-   "requires_php": "7.0",
-   "short_description": "A WordPress block to add a toggle between light and dark mode on a site.",
-   "slug": "richtabor--dark-mode-toggle-block",
-   "stars": 53,
-   "tags": [
-    "wordpress",
-    "wordpress-block"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.0.5"
-  },
-  {
    "author": "<a href=\"https://github.com/alextselegidis\">alextselegidis</a>",
    "author_profile": "https://github.com/alextselegidis",
    "build": "release-asset",
@@ -2026,6 +1996,36 @@
     "wordpress-plugin"
    ],
    "version": "3.2.38"
+  },
+  {
+   "author": "<a href=\"https://github.com/richtabor\">richtabor</a>",
+   "author_profile": "https://github.com/richtabor",
+   "build": "release-asset",
+   "default_branch": "main",
+   "description": "A WordPress block to add a toggle between light and dark mode on a site.",
+   "download_url": "https://github.com/richtabor/dark-mode-toggle-block/releases/download/v1.0.5/dark-mode-toggle-block.zip",
+   "homepage": "https://github.com/richtabor/dark-mode-toggle-block",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2025-12-01 16:35:56",
+   "name": "Dark Mode Toggle Block",
+   "provider": "github",
+   "pushed_at": "2025-12-01T16:35:56Z",
+   "requires": "6.4",
+   "requires_php": "7.0",
+   "short_description": "A WordPress block to add a toggle between light and dark mode on a site.",
+   "slug": "richtabor--dark-mode-toggle-block",
+   "stars": 53,
+   "tags": [
+    "wordpress",
+    "wordpress-block"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.0.5"
   },
   {
    "author": "<a href=\"https://github.com/mayeenulislam\">mayeenulislam</a>",
@@ -2368,15 +2368,10 @@
    "version": "1.11.0"
   },
   {
-   "slug": "AyeCode--geodirectory",
-   "name": "GeoDirectory",
-   "version": "2.8.210",
    "author": "<a href=\"https://github.com/AyeCode\">AyeCode</a>",
    "author_profile": "https://github.com/AyeCode",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "GeoDirectory is the leading Directory Plugin for WordPress. Compatible with Gutenberg and the most popular page builders such as Elementor, Oxygen, Be",
+   "build": "tag-archive",
+   "default_branch": "master",
    "description": "GeoDirectory is the leading Directory Plugin for WordPress. Compatible with Gutenberg and the most popular page builders such as Elementor, Oxygen, Beaver Builder and Divi. GeoDirectory is the only solution for WordPress that can scale to millions of listings and high traffic.",
    "download_url": "https://codeload.github.com/AyeCode/geodirectory/zip/refs/tags/2.8.210",
    "homepage": "https://github.com/AyeCode/geodirectory",
@@ -2384,19 +2379,24 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-04 14:32:14",
+   "name": "GeoDirectory",
+   "provider": "github",
+   "pushed_at": "2026-12-04T14:32:14Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "GeoDirectory is the leading Directory Plugin for WordPress. Compatible with Gutenberg and the most popular page builders such as Elementor, Oxygen, Be",
+   "slug": "AyeCode--geodirectory",
+   "stars": 44,
    "tags": [
     "geodirectory",
     "wordpress",
     "wordpress-development"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 44,
-   "pushed_at": "2026-12-04T14:32:14Z",
-   "provider": "github",
-   "build": "tag-archive",
-   "default_branch": "master"
+   "version": "2.8.210"
   },
   {
    "author": "<a href=\"https://github.com/ainsleyclark\">ainsleyclark</a>",
@@ -2540,15 +2540,10 @@
    "version": "3.0.116"
   },
   {
-   "slug": "wpeventmanager--wp-event-manager",
-   "name": "WP Event Manager",
-   "version": "3.4.2",
    "author": "<a href=\"https://github.com/wpeventmanager\">wpeventmanager</a>",
    "author_profile": "https://github.com/wpeventmanager",
-   "requires": "6.5",
-   "tested": "6.7",
-   "requires_php": "7.6",
-   "short_description": "WP Event Manager is a lightweight, scalable and full-featured event management plugin for adding event listing functionality to your WordPress site. T",
+   "build": "tag-archive",
+   "default_branch": "master",
    "description": "WP Event Manager is a lightweight, scalable and full-featured event management plugin for adding event listing functionality to your WordPress site. The shortcode lists all the events, it can work with any theme and is really easy to setup and customise.",
    "download_url": "https://codeload.github.com/wpeventmanager/wp-event-manager/zip/refs/tags/3.4.2",
    "homepage": "https://github.com/wpeventmanager/wp-event-manager",
@@ -2556,6 +2551,14 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-05 11:30:01",
+   "name": "WP Event Manager",
+   "provider": "github",
+   "pushed_at": "2026-12-05T11:30:01Z",
+   "requires": "6.5",
+   "requires_php": "7.6",
+   "short_description": "WP Event Manager is a lightweight, scalable and full-featured event management plugin for adding event listing functionality to your WordPress site. T",
+   "slug": "wpeventmanager--wp-event-manager",
+   "stars": 40,
    "tags": [
     "calendar",
     "event",
@@ -2567,14 +2570,11 @@
     "tickets",
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 40,
-   "pushed_at": "2026-12-05T11:30:01Z",
-   "provider": "github",
-   "build": "tag-archive",
-   "default_branch": "master"
+   "version": "3.4.2"
   },
   {
    "author": "<a href=\"https://github.com/jinksraevan\">jinksraevan</a>",
@@ -2774,38 +2774,6 @@
    "version": "1.2.5"
   },
   {
-   "slug": "themegrill--everest-forms",
-   "name": "Everest Forms",
-   "version": "3.6.7",
-   "author": "<a href=\"https://github.com/themegrill\">themegrill</a>",
-   "author_profile": "https://github.com/themegrill",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "A drag and drop form builder plugin to create powerful WordPress forms in minutes.",
-   "description": "A drag and drop form builder plugin to create powerful WordPress forms in minutes.",
-   "download_url": "https://codeload.github.com/themegrill/everest-forms/zip/refs/tags/3.6.7",
-   "homepage": "https://github.com/themegrill/everest-forms",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-04 10:46:32",
-   "tags": [
-    "everest-forms",
-    "form-builder",
-    "php",
-    "wordpress"
-   ],
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "stars": 36,
-   "pushed_at": "2026-12-04T10:46:32Z",
-   "provider": "github",
-   "build": "tag-archive",
-   "default_branch": "develop"
-  },
-  {
    "author": "<a href=\"https://github.com/iamdharmesh\">iamdharmesh</a>",
    "author_profile": "https://github.com/iamdharmesh",
    "build": "release-asset",
@@ -2838,6 +2806,38 @@
     "wordpress-plugin"
    ],
    "version": "1.1.10"
+  },
+  {
+   "author": "<a href=\"https://github.com/themegrill\">themegrill</a>",
+   "author_profile": "https://github.com/themegrill",
+   "build": "tag-archive",
+   "default_branch": "develop",
+   "description": "A drag and drop form builder plugin to create powerful WordPress forms in minutes.",
+   "download_url": "https://codeload.github.com/themegrill/everest-forms/zip/refs/tags/3.6.7",
+   "homepage": "https://github.com/themegrill/everest-forms",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-04 10:46:32",
+   "name": "Everest Forms",
+   "provider": "github",
+   "pushed_at": "2026-12-04T10:46:32Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A drag and drop form builder plugin to create powerful WordPress forms in minutes.",
+   "slug": "themegrill--everest-forms",
+   "stars": 36,
+   "tags": [
+    "everest-forms",
+    "form-builder",
+    "php",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "3.6.7"
   },
   {
    "author": "<a href=\"https://github.com/alleyinteractive\">alleyinteractive</a>",
@@ -3002,6 +3002,36 @@
    "version": "2.9.2"
   },
   {
+   "author": "<a href=\"https://github.com/lubusIN-archive\">lubusIN-archive</a>",
+   "author_profile": "https://github.com/lubusIN-archive",
+   "build": "tag-archive",
+   "default_branch": "master",
+   "description": "🖼️ Extend gutenberg blocks with additional background options -",
+   "download_url": "https://codeload.github.com/lubusIN-archive/block-background/zip/refs/tags/1.0.4",
+   "homepage": "https://github.com/lubusIN-archive/block-background",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2022-12-07 19:11:56",
+   "name": "Block Background",
+   "provider": "github",
+   "pushed_at": "2022-12-07T19:11:56Z",
+   "requires": "3.0.1",
+   "requires_php": "7.4",
+   "short_description": "🖼️ Extend gutenberg blocks with additional background options -",
+   "slug": "lubusIN-archive--block-background",
+   "stars": 34,
+   "tags": [
+    "gutenberg",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.0.4"
+  },
+  {
    "author": "<a href=\"https://github.com/jonoalderson\">jonoalderson</a>",
    "author_profile": "https://github.com/jonoalderson",
    "build": "release-asset",
@@ -3031,36 +3061,6 @@
     "wordpress-plugin"
    ],
    "version": "6.0.0"
-  },
-  {
-   "author": "<a href=\"https://github.com/lubusIN-archive\">lubusIN-archive</a>",
-   "author_profile": "https://github.com/lubusIN-archive",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "🖼️ Extend gutenberg blocks with additional background options -",
-   "download_url": "https://codeload.github.com/lubusIN-archive/block-background/zip/refs/tags/1.0.4",
-   "homepage": "https://github.com/lubusIN-archive/block-background",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2022-12-07 19:11:56",
-   "name": "Block Background",
-   "provider": "github",
-   "pushed_at": "2022-12-07T19:11:56Z",
-   "requires": "3.0.1",
-   "requires_php": "7.4",
-   "short_description": "🖼️ Extend gutenberg blocks with additional background options -",
-   "slug": "lubusIN-archive--block-background",
-   "stars": 34,
-   "tags": [
-    "gutenberg",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.0.4"
   },
   {
    "author": "<a href=\"https://github.com/nicoandrade\">nicoandrade</a>",
@@ -3159,36 +3159,6 @@
    "version": "3.7.2"
   },
   {
-   "author": "<a href=\"https://github.com/robertdevore\">robertdevore</a>",
-   "author_profile": "https://github.com/robertdevore",
-   "build": "release-asset",
-   "default_branch": "main",
-   "description": "A free WordPress® plugin that enables a fully customizable maintenance mode with a dedicated landing page.",
-   "download_url": "https://github.com/robertdevore/maintenance-mode-for-wordpress/releases/download/1.1.0/maintenance-mode-for-wordpress.zip",
-   "homepage": "https://github.com/robertdevore/maintenance-mode-for-wordpress",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2025-02-08 06:47:18",
-   "name": "Maintenance Mode for WordPress®",
-   "provider": "github",
-   "pushed_at": "2025-02-08T06:47:18Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A free WordPress® plugin that enables a fully customizable maintenance mode with a dedicated landing page.",
-   "slug": "robertdevore--maintenance-mode-for-wordpress",
-   "stars": 32,
-   "tags": [
-    "wordpress",
-    "wordpress-development"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.1.0"
-  },
-  {
    "author": "<a href=\"https://github.com/norcross\">norcross</a>",
    "author_profile": "https://github.com/norcross",
    "build": "tag-archive",
@@ -3249,6 +3219,36 @@
     "wordpress-plugin"
    ],
    "version": "1.0.0"
+  },
+  {
+   "author": "<a href=\"https://github.com/robertdevore\">robertdevore</a>",
+   "author_profile": "https://github.com/robertdevore",
+   "build": "release-asset",
+   "default_branch": "main",
+   "description": "A free WordPress® plugin that enables a fully customizable maintenance mode with a dedicated landing page.",
+   "download_url": "https://github.com/robertdevore/maintenance-mode-for-wordpress/releases/download/1.1.0/maintenance-mode-for-wordpress.zip",
+   "homepage": "https://github.com/robertdevore/maintenance-mode-for-wordpress",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2025-02-08 06:47:18",
+   "name": "Maintenance Mode for WordPress®",
+   "provider": "github",
+   "pushed_at": "2025-02-08T06:47:18Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A free WordPress® plugin that enables a fully customizable maintenance mode with a dedicated landing page.",
+   "slug": "robertdevore--maintenance-mode-for-wordpress",
+   "stars": 32,
+   "tags": [
+    "wordpress",
+    "wordpress-development"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.1.0"
   },
   {
    "author": "<a href=\"https://github.com/audiotheme\">audiotheme</a>",
@@ -3381,6 +3381,35 @@
    "version": "2.6.4"
   },
   {
+   "author": "<a href=\"https://github.com/alleyinteractive\">alleyinteractive</a>",
+   "author_profile": "https://github.com/alleyinteractive",
+   "build": "tag-archive",
+   "default_branch": "production",
+   "description": "Asset Manager is a toolkit for managing front-end assets and more tightly controlling where, when, and how they're loaded.",
+   "download_url": "https://codeload.github.com/alleyinteractive/wp-asset-manager/zip/refs/tags/v2.0.0",
+   "homepage": "https://github.com/alleyinteractive/wp-asset-manager",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-09-24 12:37:04",
+   "name": "Asset Manager",
+   "provider": "github",
+   "pushed_at": "2026-09-24T12:37:04Z",
+   "requires": "6.3",
+   "requires_php": "8.3",
+   "short_description": "Asset Manager is a toolkit for managing front-end assets and more tightly controlling where, when, and how they're loaded.",
+   "slug": "alleyinteractive--wp-asset-manager",
+   "stars": 30,
+   "tags": [
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "2.0.0"
+  },
+  {
    "author": "<a href=\"https://github.com/casparhubinger\">casparhubinger</a>",
    "author_profile": "https://github.com/casparhubinger",
    "build": "release-asset",
@@ -3410,35 +3439,6 @@
     "wordpress-plugin"
    ],
    "version": "0.1.6"
-  },
-  {
-   "author": "<a href=\"https://github.com/alleyinteractive\">alleyinteractive</a>",
-   "author_profile": "https://github.com/alleyinteractive",
-   "build": "tag-archive",
-   "default_branch": "production",
-   "description": "Asset Manager is a toolkit for managing front-end assets and more tightly controlling where, when, and how they're loaded.",
-   "download_url": "https://codeload.github.com/alleyinteractive/wp-asset-manager/zip/refs/tags/v2.0.0",
-   "homepage": "https://github.com/alleyinteractive/wp-asset-manager",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-09-24 12:37:04",
-   "name": "Asset Manager",
-   "provider": "github",
-   "pushed_at": "2026-09-24T12:37:04Z",
-   "requires": "6.3",
-   "requires_php": "8.3",
-   "short_description": "Asset Manager is a toolkit for managing front-end assets and more tightly controlling where, when, and how they're loaded.",
-   "slug": "alleyinteractive--wp-asset-manager",
-   "stars": 30,
-   "tags": [
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "2.0.0"
   },
   {
    "author": "<a href=\"https://github.com/mecachisenros\">mecachisenros</a>",
@@ -3508,6 +3508,35 @@
    "version": "2.10.9"
   },
   {
+   "author": "<a href=\"https://github.com/sinanisler\">sinanisler</a>",
+   "author_profile": "https://github.com/sinanisler",
+   "build": "release-asset",
+   "default_branch": "main",
+   "description": "GitHub to WordPress Sync: Streamline theme & plugin updates directly from GitHub. Easy, secure, and developer-friendly.",
+   "download_url": "https://github.com/sinanisler/github-to-wordpress-sync/releases/download/v0.10/github-to-wordpress-sync.zip",
+   "homepage": "https://github.com/sinanisler/github-to-wordpress-sync",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-10-14 12:18:33",
+   "name": "Github to WordPress Sync",
+   "provider": "github",
+   "pushed_at": "2026-10-14T12:18:33Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "GitHub to WordPress Sync: Streamline theme & plugin updates directly from GitHub. Easy, secure, and developer-friendly.",
+   "slug": "sinanisler--github-to-wordpress-sync",
+   "stars": 29,
+   "tags": [
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "0.10.0"
+  },
+  {
    "author": "<a href=\"https://github.com/leogopal\">leogopal</a>",
    "author_profile": "https://github.com/leogopal",
    "build": "tag-archive",
@@ -3536,35 +3565,6 @@
     "wordpress-plugin"
    ],
    "version": "1.2.1"
-  },
-  {
-   "author": "<a href=\"https://github.com/sinanisler\">sinanisler</a>",
-   "author_profile": "https://github.com/sinanisler",
-   "build": "release-asset",
-   "default_branch": "main",
-   "description": "GitHub to WordPress Sync: Streamline theme & plugin updates directly from GitHub. Easy, secure, and developer-friendly.",
-   "download_url": "https://github.com/sinanisler/github-to-wordpress-sync/releases/download/v0.10/github-to-wordpress-sync.zip",
-   "homepage": "https://github.com/sinanisler/github-to-wordpress-sync",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-10-14 12:18:33",
-   "name": "Github to WordPress Sync",
-   "provider": "github",
-   "pushed_at": "2026-10-14T12:18:33Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "GitHub to WordPress Sync: Streamline theme & plugin updates directly from GitHub. Easy, secure, and developer-friendly.",
-   "slug": "sinanisler--github-to-wordpress-sync",
-   "stars": 29,
-   "tags": [
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "0.10.0"
   },
   {
    "author": "<a href=\"https://github.com/awesomemotive\">awesomemotive</a>",
@@ -3677,64 +3677,6 @@
    "version": "4.2.3"
   },
   {
-   "author": "<a href=\"https://github.com/markjaquith\">markjaquith</a>",
-   "author_profile": "https://github.com/markjaquith",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "#WordPressPlugin: Helps you craft amazing post URL slugs, for that hand-crafted URL feel.",
-   "download_url": "https://codeload.github.com/markjaquith/slug-control/zip/refs/tags/0.1.0",
-   "homepage": "https://github.com/markjaquith/slug-control",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2024-03-18 20:46:56",
-   "name": "Slug Control",
-   "provider": "github",
-   "pushed_at": "2024-03-18T20:46:56Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "#WordPressPlugin: Helps you craft amazing post URL slugs, for that hand-crafted URL feel.",
-   "slug": "markjaquith--slug-control",
-   "stars": 27,
-   "tags": [
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "0.1.0"
-  },
-  {
-   "author": "<a href=\"https://github.com/2ndkauboy\">2ndkauboy</a>",
-   "author_profile": "https://github.com/2ndkauboy",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "A simple plugin which enables a user to overwrite localization string from the WordPress core, plugins and themes, using it's own language files",
-   "download_url": "https://codeload.github.com/2ndkauboy/textdomain-overwrite/zip/refs/tags/1.0",
-   "homepage": "https://github.com/2ndkauboy/textdomain-overwrite",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2015-08-06 14:17:37",
-   "name": "Textdomain Overwrite",
-   "provider": "github",
-   "pushed_at": "2015-08-06T14:17:37Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A simple plugin which enables a user to overwrite localization string from the WordPress core, plugins and themes, using it's own language files",
-   "slug": "2ndkauboy--textdomain-overwrite",
-   "stars": 27,
-   "tags": [
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.0.0"
-  },
-  {
    "author": "<a href=\"https://github.com/troyanov\">troyanov</a>",
    "author_profile": "https://github.com/troyanov",
    "build": "tag-archive",
@@ -3767,35 +3709,33 @@
    "version": "1.2.0"
   },
   {
-   "author": "<a href=\"https://github.com/strangerstudios\">strangerstudios</a>",
-   "author_profile": "https://github.com/strangerstudios",
+   "author": "<a href=\"https://github.com/2ndkauboy\">2ndkauboy</a>",
+   "author_profile": "https://github.com/2ndkauboy",
    "build": "tag-archive",
-   "default_branch": "dev",
-   "description": "This is the \"drip feed content\" module for Paid Memberships Pro.",
-   "download_url": "https://codeload.github.com/strangerstudios/pmpro-series/zip/refs/tags/1.0.3",
-   "homepage": "https://github.com/strangerstudios/pmpro-series",
+   "default_branch": "master",
+   "description": "A simple plugin which enables a user to overwrite localization string from the WordPress core, plugins and themes, using it's own language files",
+   "download_url": "https://codeload.github.com/2ndkauboy/textdomain-overwrite/zip/refs/tags/1.0",
+   "homepage": "https://github.com/2ndkauboy/textdomain-overwrite",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-11-19 15:05:51",
-   "name": "Paid Memberships Pro - Series",
+   "last_updated": "2015-08-06 14:17:37",
+   "name": "Textdomain Overwrite",
    "provider": "github",
-   "pushed_at": "2026-11-19T15:05:51Z",
+   "pushed_at": "2015-08-06T14:17:37Z",
    "requires": "6.0",
    "requires_php": "7.4",
-   "short_description": "This is the \"drip feed content\" module for Paid Memberships Pro.",
-   "slug": "strangerstudios--pmpro-series",
+   "short_description": "A simple plugin which enables a user to overwrite localization string from the WordPress core, plugins and themes, using it's own language files",
+   "slug": "2ndkauboy--textdomain-overwrite",
    "stars": 27,
    "tags": [
-    "paid-memberships-pro",
-    "strangerstudios-product",
     "wordpress"
    ],
    "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "1.0.3"
+   "version": "1.0.0"
   },
   {
    "author": "<a href=\"https://github.com/WP-Autoplugin\">WP-Autoplugin</a>",
@@ -3830,34 +3770,94 @@
    "version": "1.1.4"
   },
   {
+   "slug": "Automattic--vip-governance-plugin",
+   "name": "WordPress VIP Block Governance",
+   "version": "1.0.20",
    "author": "<a href=\"https://github.com/Automattic\">Automattic</a>",
    "author_profile": "https://github.com/Automattic",
-   "build": "release-asset",
-   "default_branch": "trunk",
+   "requires": "6.8",
+   "tested": "6.7",
+   "requires_php": "8.2",
+   "short_description": "WordPress plugin that adds additional governance capabilities to the block editor.",
    "description": "WordPress plugin that adds additional governance capabilities to the block editor.",
    "download_url": "https://github.com/Automattic/vip-governance-plugin/releases/download/1.0.20/vip-governance-1.0.20.zip",
    "homepage": "https://github.com/Automattic/vip-governance-plugin",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-01 00:32:36",
-   "name": "WordPress VIP Block Governance",
-   "provider": "github",
-   "pushed_at": "2026-12-01T00:32:36Z",
-   "requires": "6.8",
-   "requires_php": "8.2",
-   "short_description": "WordPress plugin that adds additional governance capabilities to the block editor.",
-   "slug": "Automattic--vip-governance-plugin",
-   "stars": 27,
+   "last_updated": "2026-12-06 06:22:53",
    "tags": [
     "wordpress",
     "wpvip-plugin"
+   ],
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "stars": 27,
+   "pushed_at": "2026-12-06T06:22:53Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "trunk"
+  },
+  {
+   "author": "<a href=\"https://github.com/markjaquith\">markjaquith</a>",
+   "author_profile": "https://github.com/markjaquith",
+   "build": "tag-archive",
+   "default_branch": "master",
+   "description": "#WordPressPlugin: Helps you craft amazing post URL slugs, for that hand-crafted URL feel.",
+   "download_url": "https://codeload.github.com/markjaquith/slug-control/zip/refs/tags/0.1.0",
+   "homepage": "https://github.com/markjaquith/slug-control",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2024-03-18 20:46:56",
+   "name": "Slug Control",
+   "provider": "github",
+   "pushed_at": "2024-03-18T20:46:56Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "#WordPressPlugin: Helps you craft amazing post URL slugs, for that hand-crafted URL feel.",
+   "slug": "markjaquith--slug-control",
+   "stars": 27,
+   "tags": [
+    "wordpress"
    ],
    "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "1.0.20"
+   "version": "0.1.0"
+  },
+  {
+   "author": "<a href=\"https://github.com/strangerstudios\">strangerstudios</a>",
+   "author_profile": "https://github.com/strangerstudios",
+   "build": "tag-archive",
+   "default_branch": "dev",
+   "description": "This is the \"drip feed content\" module for Paid Memberships Pro.",
+   "download_url": "https://codeload.github.com/strangerstudios/pmpro-series/zip/refs/tags/1.0.3",
+   "homepage": "https://github.com/strangerstudios/pmpro-series",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-11-19 15:05:51",
+   "name": "Paid Memberships Pro - Series",
+   "provider": "github",
+   "pushed_at": "2026-11-19T15:05:51Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "This is the \"drip feed content\" module for Paid Memberships Pro.",
+   "slug": "strangerstudios--pmpro-series",
+   "stars": 27,
+   "tags": [
+    "paid-memberships-pro",
+    "strangerstudios-product",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.0.3"
   },
   {
    "author": "<a href=\"https://github.com/lubusIN-archive\">lubusIN-archive</a>",
@@ -3890,73 +3890,6 @@
     "wordpress-plugin"
    ],
    "version": "1.0.0"
-  },
-  {
-   "author": "<a href=\"https://github.com/getdave\">getdave</a>",
-   "author_profile": "https://github.com/getdave",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "On-demand image manipulation for WordPress via the Intervention Library.",
-   "download_url": "https://codeload.github.com/getdave/wp-intervention/zip/refs/tags/1.1.0",
-   "homepage": "https://github.com/getdave/wp-intervention",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2023-01-05 16:27:23",
-   "name": "WP Intervention Image Manipulation",
-   "provider": "github",
-   "pushed_at": "2023-01-05T16:27:23Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "On-demand image manipulation for WordPress via the Intervention Library.",
-   "slug": "getdave--wp-intervention",
-   "stars": 26,
-   "tags": [
-    "image-manipulation",
-    "imagick",
-    "intervention",
-    "intervention-image",
-    "intervention-library",
-    "wordpress",
-    "wp-intervention"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.1.0"
-  },
-  {
-   "author": "<a href=\"https://github.com/inpsyde\">inpsyde</a>",
-   "author_profile": "https://github.com/inpsyde",
-   "build": "release-asset",
-   "default_branch": "dev/main",
-   "description": "A WordPress plugin that explores potential improvements for WordPress Multisite.",
-   "download_url": "https://github.com/inpsyde/multisyde/releases/download/1.3.0/multisyde.zip",
-   "homepage": "https://github.com/inpsyde/multisyde",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-01 09:16:34",
-   "name": "MultiSyde",
-   "provider": "github",
-   "pushed_at": "2026-12-01T09:16:34Z",
-   "requires": "6.8",
-   "requires_php": "7.4",
-   "short_description": "A WordPress plugin that explores potential improvements for WordPress Multisite.",
-   "slug": "inpsyde--multisyde",
-   "stars": 26,
-   "tags": [
-    "experimental",
-    "hacktoberfest",
-    "multisite",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.3.0"
   },
   {
    "author": "<a href=\"https://github.com/strangerstudios\">strangerstudios</a>",
@@ -4023,6 +3956,73 @@
    "version": "0.2.0"
   },
   {
+   "author": "<a href=\"https://github.com/getdave\">getdave</a>",
+   "author_profile": "https://github.com/getdave",
+   "build": "tag-archive",
+   "default_branch": "master",
+   "description": "On-demand image manipulation for WordPress via the Intervention Library.",
+   "download_url": "https://codeload.github.com/getdave/wp-intervention/zip/refs/tags/1.1.0",
+   "homepage": "https://github.com/getdave/wp-intervention",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2023-01-05 16:27:23",
+   "name": "WP Intervention Image Manipulation",
+   "provider": "github",
+   "pushed_at": "2023-01-05T16:27:23Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "On-demand image manipulation for WordPress via the Intervention Library.",
+   "slug": "getdave--wp-intervention",
+   "stars": 26,
+   "tags": [
+    "image-manipulation",
+    "imagick",
+    "intervention",
+    "intervention-image",
+    "intervention-library",
+    "wordpress",
+    "wp-intervention"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.1.0"
+  },
+  {
+   "author": "<a href=\"https://github.com/verygoodplugins\">verygoodplugins</a>",
+   "author_profile": "https://github.com/verygoodplugins",
+   "build": "tag-archive",
+   "default_branch": "main",
+   "description": "FluentCRM module that triggers automations when a contact field changes — any standard or custom field, optionally to a specific value.",
+   "download_url": "https://codeload.github.com/verygoodplugins/fluent-crm-field-updated-trigger/zip/refs/tags/1.2.0",
+   "homepage": "https://github.com/verygoodplugins/fluent-crm-field-updated-trigger",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-05-15 21:54:35",
+   "name": "FluentCRM - Field Updated Trigger",
+   "provider": "github",
+   "pushed_at": "2026-05-15T21:54:35Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "FluentCRM module that triggers automations when a contact field changes — any standard or custom field, optionally to a specific value.",
+   "slug": "verygoodplugins--fluent-crm-field-updated-trigger",
+   "stars": 26,
+   "tags": [
+    "automation",
+    "crm",
+    "fluentcrm",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.2.0"
+  },
+  {
    "author": "<a href=\"https://github.com/frankiejarrett\">frankiejarrett</a>",
    "author_profile": "https://github.com/frankiejarrett",
    "build": "tag-archive",
@@ -4086,36 +4086,36 @@
    "version": "2.4.4"
   },
   {
-   "author": "<a href=\"https://github.com/verygoodplugins\">verygoodplugins</a>",
-   "author_profile": "https://github.com/verygoodplugins",
-   "build": "tag-archive",
-   "default_branch": "main",
-   "description": "FluentCRM module that triggers automations when a contact field changes — any standard or custom field, optionally to a specific value.",
-   "download_url": "https://codeload.github.com/verygoodplugins/fluent-crm-field-updated-trigger/zip/refs/tags/1.2.0",
-   "homepage": "https://github.com/verygoodplugins/fluent-crm-field-updated-trigger",
+   "author": "<a href=\"https://github.com/inpsyde\">inpsyde</a>",
+   "author_profile": "https://github.com/inpsyde",
+   "build": "release-asset",
+   "default_branch": "dev/main",
+   "description": "A WordPress plugin that explores potential improvements for WordPress Multisite.",
+   "download_url": "https://github.com/inpsyde/multisyde/releases/download/1.3.0/multisyde.zip",
+   "homepage": "https://github.com/inpsyde/multisyde",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-05-15 21:54:35",
-   "name": "FluentCRM - Field Updated Trigger",
+   "last_updated": "2026-12-01 09:16:34",
+   "name": "MultiSyde",
    "provider": "github",
-   "pushed_at": "2026-05-15T21:54:35Z",
-   "requires": "6.0",
+   "pushed_at": "2026-12-01T09:16:34Z",
+   "requires": "6.8",
    "requires_php": "7.4",
-   "short_description": "FluentCRM module that triggers automations when a contact field changes — any standard or custom field, optionally to a specific value.",
-   "slug": "verygoodplugins--fluent-crm-field-updated-trigger",
+   "short_description": "A WordPress plugin that explores potential improvements for WordPress Multisite.",
+   "slug": "inpsyde--multisyde",
    "stars": 26,
    "tags": [
-    "automation",
-    "crm",
-    "fluentcrm",
+    "experimental",
+    "hacktoberfest",
+    "multisite",
     "wordpress"
    ],
    "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "1.2.0"
+   "version": "1.3.0"
   },
   {
    "author": "<a href=\"https://github.com/marinsagovac\">marinsagovac</a>",
@@ -4221,35 +4221,6 @@
    "version": "2.6.5"
   },
   {
-   "author": "<a href=\"https://github.com/Brugman\">Brugman</a>",
-   "author_profile": "https://github.com/Brugman",
-   "build": "tag-archive",
-   "default_branch": "develop",
-   "description": "A WordPress plugin for ACF. Create, move, distribute and sync your Field Groups as JSON.",
-   "download_url": "https://codeload.github.com/Brugman/acf-agency-workflow/zip/refs/tags/v1.3.0",
-   "homepage": "https://github.com/Brugman/acf-agency-workflow",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2021-05-08 14:12:04",
-   "name": "ACF Agency Workflow",
-   "provider": "github",
-   "pushed_at": "2021-05-08T14:12:04Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A WordPress plugin for ACF. Create, move, distribute and sync your Field Groups as JSON.",
-   "slug": "Brugman--acf-agency-workflow",
-   "stars": 25,
-   "tags": [
-    "advanced-custom-fields"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.3.0"
-  },
-  {
    "author": "<a href=\"https://github.com/JasonTheAdams\">JasonTheAdams</a>",
    "author_profile": "https://github.com/JasonTheAdams",
    "build": "tag-archive",
@@ -4278,6 +4249,35 @@
     "wordpress-plugin"
    ],
    "version": "1.3.3"
+  },
+  {
+   "author": "<a href=\"https://github.com/Brugman\">Brugman</a>",
+   "author_profile": "https://github.com/Brugman",
+   "build": "tag-archive",
+   "default_branch": "develop",
+   "description": "A WordPress plugin for ACF. Create, move, distribute and sync your Field Groups as JSON.",
+   "download_url": "https://codeload.github.com/Brugman/acf-agency-workflow/zip/refs/tags/v1.3.0",
+   "homepage": "https://github.com/Brugman/acf-agency-workflow",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2021-05-08 14:12:04",
+   "name": "ACF Agency Workflow",
+   "provider": "github",
+   "pushed_at": "2021-05-08T14:12:04Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A WordPress plugin for ACF. Create, move, distribute and sync your Field Groups as JSON.",
+   "slug": "Brugman--acf-agency-workflow",
+   "stars": 25,
+   "tags": [
+    "advanced-custom-fields"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.3.0"
   },
   {
    "author": "<a href=\"https://github.com/bjornfix\">bjornfix</a>",
@@ -4449,37 +4449,6 @@
    "version": "1.3.6"
   },
   {
-   "author": "<a href=\"https://github.com/dashed-slug\">dashed-slug</a>",
-   "author_profile": "https://github.com/dashed-slug",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "Bitcoin and Altcoin Wallets FREE WordPress Plugin: Custodial cryptocurrency wallets: Let your users deposit, withdraw, and transfer bitcoin and altcoins on your site.",
-   "download_url": "https://codeload.github.com/dashed-slug/wallets/zip/refs/tags/6.4.1",
-   "homepage": "https://github.com/dashed-slug/wallets",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-02-18 13:05:50",
-   "name": "Bitcoin and Altcoin Wallets",
-   "provider": "github",
-   "pushed_at": "2026-02-18T13:05:50Z",
-   "requires": "6.0",
-   "requires_php": "7.2",
-   "short_description": "Bitcoin and Altcoin Wallets FREE WordPress Plugin: Custodial cryptocurrency wallets: Let your users deposit, withdraw, and transfer bitcoin and altcoi",
-   "slug": "dashed-slug--wallets",
-   "stars": 23,
-   "tags": [
-    "bitcoin",
-    "cryptocurrency",
-    "ledgers"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "6.4.1"
-  },
-  {
    "author": "<a href=\"https://github.com/codestag\">codestag</a>",
    "author_profile": "https://github.com/codestag",
    "build": "tag-archive",
@@ -4545,39 +4514,35 @@
    "version": "11.0.6"
   },
   {
-   "author": "<a href=\"https://github.com/grabwp\">grabwp</a>",
-   "author_profile": "https://github.com/grabwp",
+   "author": "<a href=\"https://github.com/dashed-slug\">dashed-slug</a>",
+   "author_profile": "https://github.com/dashed-slug",
    "build": "tag-archive",
-   "default_branch": "main",
-   "description": "GrabWP Tenancy provides the foundation for multi-tenant WordPress with essential isolation features. This plugin focuses on cost-effective multi-tenancy with shared resources and basic tenant separation. Download at https://wordpress.org/plugins/grabwp-tenancy/",
-   "download_url": "https://codeload.github.com/grabwp/grabwp-tenancy/zip/refs/tags/v1.1.18",
-   "homepage": "https://github.com/grabwp/grabwp-tenancy",
+   "default_branch": "master",
+   "description": "Bitcoin and Altcoin Wallets FREE WordPress Plugin: Custodial cryptocurrency wallets: Let your users deposit, withdraw, and transfer bitcoin and altcoins on your site.",
+   "download_url": "https://codeload.github.com/dashed-slug/wallets/zip/refs/tags/6.4.1",
+   "homepage": "https://github.com/dashed-slug/wallets",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-11-24 16:12:44",
-   "name": "GrabWP Tenancy",
+   "last_updated": "2026-02-18 13:05:50",
+   "name": "Bitcoin and Altcoin Wallets",
    "provider": "github",
-   "pushed_at": "2026-11-24T16:12:44Z",
-   "requires": "5.0",
-   "requires_php": "7.4",
-   "short_description": "GrabWP Tenancy provides the foundation for multi-tenant WordPress with essential isolation features. This plugin focuses on cost-effective multi-tenan",
-   "slug": "grabwp--grabwp-tenancy",
+   "pushed_at": "2026-02-18T13:05:50Z",
+   "requires": "6.0",
+   "requires_php": "7.2",
+   "short_description": "Bitcoin and Altcoin Wallets FREE WordPress Plugin: Custodial cryptocurrency wallets: Let your users deposit, withdraw, and transfer bitcoin and altcoi",
+   "slug": "dashed-slug--wallets",
    "stars": 23,
    "tags": [
-    "multi-tenant",
-    "multisite",
-    "multitenancy",
-    "php",
-    "saas",
-    "waas",
-    "wordpress"
+    "bitcoin",
+    "cryptocurrency",
+    "ledgers"
    ],
    "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "1.1.18"
+   "version": "6.4.1"
   },
   {
    "author": "<a href=\"https://github.com/AgoraIO\">AgoraIO</a>",
@@ -4648,15 +4613,45 @@
    "version": "0.0.2"
   },
   {
-   "slug": "Dan0sz--host-webfonts-locally",
-   "name": "OMGF",
-   "version": "6.5.1",
+   "author": "<a href=\"https://github.com/grabwp\">grabwp</a>",
+   "author_profile": "https://github.com/grabwp",
+   "build": "tag-archive",
+   "default_branch": "main",
+   "description": "GrabWP Tenancy provides the foundation for multi-tenant WordPress with essential isolation features. This plugin focuses on cost-effective multi-tenancy with shared resources and basic tenant separation. Download at https://wordpress.org/plugins/grabwp-tenancy/",
+   "download_url": "https://codeload.github.com/grabwp/grabwp-tenancy/zip/refs/tags/v1.1.18",
+   "homepage": "https://github.com/grabwp/grabwp-tenancy",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-11-24 16:12:44",
+   "name": "GrabWP Tenancy",
+   "provider": "github",
+   "pushed_at": "2026-11-24T16:12:44Z",
+   "requires": "5.0",
+   "requires_php": "7.4",
+   "short_description": "GrabWP Tenancy provides the foundation for multi-tenant WordPress with essential isolation features. This plugin focuses on cost-effective multi-tenan",
+   "slug": "grabwp--grabwp-tenancy",
+   "stars": 23,
+   "tags": [
+    "multi-tenant",
+    "multisite",
+    "multitenancy",
+    "php",
+    "saas",
+    "waas",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.1.18"
+  },
+  {
    "author": "<a href=\"https://github.com/Dan0sz\">Dan0sz</a>",
    "author_profile": "https://github.com/Dan0sz",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "OMGF automagically caches the Google Fonts used by your theme/plugins locally. No configuration (or brains) required!",
+   "build": "release-asset",
+   "default_branch": "master",
    "description": "OMGF automagically caches the Google Fonts used by your theme/plugins locally. No configuration (or brains) required!",
    "download_url": "https://github.com/Dan0sz/host-webfonts-locally/releases/download/v6.5.1/host-webfonts-local.zip",
    "homepage": "https://github.com/Dan0sz/host-webfonts-locally",
@@ -4664,6 +4659,14 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-04 12:17:44",
+   "name": "OMGF",
+   "provider": "github",
+   "pushed_at": "2026-12-04T12:17:44Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "OMGF automagically caches the Google Fonts used by your theme/plugins locally. No configuration (or brains) required!",
+   "slug": "Dan0sz--host-webfonts-locally",
+   "stars": 23,
    "tags": [
     "ajax",
     "gdpr",
@@ -4672,14 +4675,11 @@
     "webfonts",
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 23,
-   "pushed_at": "2026-12-04T12:17:44Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "master"
+   "version": "6.5.1"
   },
   {
    "author": "<a href=\"https://github.com/februality\">februality</a>",
@@ -4983,6 +4983,35 @@
    "version": "1.0.5"
   },
   {
+   "author": "<a href=\"https://github.com/alleyinteractive\">alleyinteractive</a>",
+   "author_profile": "https://github.com/alleyinteractive",
+   "build": "tag-archive",
+   "default_branch": "develop",
+   "description": "See your post, term, and user meta data.",
+   "download_url": "https://codeload.github.com/alleyinteractive/meta-inspector/zip/refs/tags/v1.3.0",
+   "homepage": "https://github.com/alleyinteractive/meta-inspector",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-01 06:05:16",
+   "name": "Meta Inspector",
+   "provider": "github",
+   "pushed_at": "2026-12-01T06:05:16Z",
+   "requires": "6.5",
+   "requires_php": "8.3",
+   "short_description": "See your post, term, and user meta data.",
+   "slug": "alleyinteractive--meta-inspector",
+   "stars": 21,
+   "tags": [
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.3.0"
+  },
+  {
    "author": "<a href=\"https://github.com/Labs64\">Labs64</a>",
    "author_profile": "https://github.com/Labs64",
    "build": "tag-archive",
@@ -5016,35 +5045,6 @@
     "wordpress-plugin"
    ],
    "version": "1.1.17"
-  },
-  {
-   "author": "<a href=\"https://github.com/alleyinteractive\">alleyinteractive</a>",
-   "author_profile": "https://github.com/alleyinteractive",
-   "build": "tag-archive",
-   "default_branch": "develop",
-   "description": "See your post, term, and user meta data.",
-   "download_url": "https://codeload.github.com/alleyinteractive/meta-inspector/zip/refs/tags/v1.3.0",
-   "homepage": "https://github.com/alleyinteractive/meta-inspector",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-01 06:05:16",
-   "name": "Meta Inspector",
-   "provider": "github",
-   "pushed_at": "2026-12-01T06:05:16Z",
-   "requires": "6.5",
-   "requires_php": "8.3",
-   "short_description": "See your post, term, and user meta data.",
-   "slug": "alleyinteractive--meta-inspector",
-   "stars": 21,
-   "tags": [
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.3.0"
   },
   {
    "author": "<a href=\"https://github.com/wpsf\">wpsf</a>",
@@ -5094,34 +5094,36 @@
    "version": "0.8.0"
   },
   {
-   "author": "<a href=\"https://github.com/strangerstudios\">strangerstudios</a>",
-   "author_profile": "https://github.com/strangerstudios",
-   "build": "tag-archive",
-   "default_branch": "dev",
-   "description": "Connect multiple non-multisite WordPress sites together to share logins through SSO.",
-   "download_url": "https://codeload.github.com/strangerstudios/wp-sso/zip/refs/tags/0.1.2",
-   "homepage": "https://github.com/strangerstudios/wp-sso",
+   "slug": "WebberZone--top-10",
+   "name": "WebberZone Top 10",
+   "version": "4.7.3",
+   "author": "<a href=\"https://github.com/WebberZone\">WebberZone</a>",
+   "author_profile": "https://github.com/WebberZone",
+   "requires": "6.8",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Top 10 - Popular Posts plugin for WordPress",
+   "description": "Top 10 - Popular Posts plugin for WordPress",
+   "download_url": "https://github.com/WebberZone/top-10/releases/download/v4.7.3/top-10.zip",
+   "homepage": "https://github.com/WebberZone/top-10",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2022-07-22 14:53:28",
-   "name": "WP Single Sign On (SSO)",
-   "provider": "github",
-   "pushed_at": "2022-07-22T14:53:28Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Connect multiple non-multisite WordPress sites together to share logins through SSO.",
-   "slug": "strangerstudios--wp-sso",
-   "stars": 20,
+   "last_updated": "2026-12-06 08:08:54",
    "tags": [
-    "strangerstudios-product",
+    "counter",
+    "popular-posts",
+    "tracker",
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "0.1.2"
+   "stars": 20,
+   "pushed_at": "2026-12-06T08:08:54Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/pixelgrade\">pixelgrade</a>",
@@ -5154,36 +5156,128 @@
    "version": "2.0.1"
   },
   {
-   "slug": "WebberZone--top-10",
-   "name": "WebberZone Top 10",
-   "version": "4.7.2",
-   "author": "<a href=\"https://github.com/WebberZone\">WebberZone</a>",
-   "author_profile": "https://github.com/WebberZone",
-   "requires": "6.8",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "Top 10 - Popular Posts plugin for WordPress",
-   "description": "Top 10 - Popular Posts plugin for WordPress",
-   "download_url": "https://github.com/WebberZone/top-10/releases/download/v4.7.2/top-10.zip",
-   "homepage": "https://github.com/WebberZone/top-10",
+   "author": "<a href=\"https://github.com/frankiejarrett\">frankiejarrett</a>",
+   "author_profile": "https://github.com/frankiejarrett",
+   "build": "tag-archive",
+   "default_branch": "master",
+   "description": "Require certain users to change their passwords on a regular basis.",
+   "download_url": "https://codeload.github.com/frankiejarrett/expire-passwords/zip/refs/tags/0.6.0",
+   "homepage": "https://github.com/frankiejarrett/expire-passwords",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-05 10:52:40",
+   "last_updated": "2023-06-01 07:26:18",
+   "name": "Expire Passwords",
+   "provider": "github",
+   "pushed_at": "2023-06-01T07:26:18Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Require certain users to change their passwords on a regular basis.",
+   "slug": "frankiejarrett--expire-passwords",
+   "stars": 20,
    "tags": [
-    "counter",
-    "popular-posts",
-    "tracker",
-    "wordpress"
+    "wordpress",
+    "wordpress-security"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "stars": 20,
-   "pushed_at": "2026-12-05T10:52:40Z",
+   "version": "0.6.0"
+  },
+  {
+   "author": "<a href=\"https://github.com/hiwelo\">hiwelo</a>",
+   "author_profile": "https://github.com/hiwelo",
+   "build": "tag-archive",
+   "default_branch": "master",
+   "description": "With Raccoon, use a JSON or YAML file to manage WordPress theme features",
+   "download_url": "https://codeload.github.com/hiwelo/raccoon-plugin/zip/refs/tags/v1.4.3",
+   "homepage": "https://github.com/hiwelo/raccoon-plugin",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2017-08-14 14:26:56",
+   "name": "Raccoon WordPress Plugin",
    "provider": "github",
-   "build": "release-asset",
-   "default_branch": "master"
+   "pushed_at": "2017-08-14T14:26:56Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "With Raccoon, use a JSON or YAML file to manage WordPress theme features",
+   "slug": "hiwelo--raccoon-plugin",
+   "stars": 20,
+   "tags": [
+    "json",
+    "wordpress",
+    "wordpress-admin",
+    "wordpress-configuration",
+    "wordpress-development",
+    "yaml"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "1.4.3"
+  },
+  {
+   "author": "<a href=\"https://github.com/strangerstudios\">strangerstudios</a>",
+   "author_profile": "https://github.com/strangerstudios",
+   "build": "tag-archive",
+   "default_branch": "dev",
+   "description": "Connect multiple non-multisite WordPress sites together to share logins through SSO.",
+   "download_url": "https://codeload.github.com/strangerstudios/wp-sso/zip/refs/tags/0.1.2",
+   "homepage": "https://github.com/strangerstudios/wp-sso",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2022-07-22 14:53:28",
+   "name": "WP Single Sign On (SSO)",
+   "provider": "github",
+   "pushed_at": "2022-07-22T14:53:28Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Connect multiple non-multisite WordPress sites together to share logins through SSO.",
+   "slug": "strangerstudios--wp-sso",
+   "stars": 20,
+   "tags": [
+    "strangerstudios-product",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "0.1.2"
+  },
+  {
+   "author": "<a href=\"https://github.com/builtbycactus\">builtbycactus</a>",
+   "author_profile": "https://github.com/builtbycactus",
+   "build": "tag-archive",
+   "default_branch": "master",
+   "description": "Adds the ability to fetch total post counts from WP-GraphQL",
+   "download_url": "https://codeload.github.com/builtbycactus/total-counts-for-wp-graphql/zip/refs/tags/0.0.2",
+   "homepage": "https://github.com/builtbycactus/total-counts-for-wp-graphql",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2022-08-31 16:29:17",
+   "name": "Total Counts for WPGraphQL",
+   "provider": "github",
+   "pushed_at": "2022-08-31T16:29:17Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Adds the ability to fetch total post counts from WP-GraphQL",
+   "slug": "builtbycactus--total-counts-for-wp-graphql",
+   "stars": 20,
+   "tags": [
+    "wordpress",
+    "wp-graphql"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-plugin"
+   ],
+   "version": "0.0.2"
   },
   {
    "author": "<a href=\"https://github.com/scthakuri\">scthakuri</a>",
@@ -5265,98 +5359,71 @@
    "version": "1.9.6"
   },
   {
-   "author": "<a href=\"https://github.com/hiwelo\">hiwelo</a>",
-   "author_profile": "https://github.com/hiwelo",
+   "author": "<a href=\"https://github.com/rock-solid\">rock-solid</a>",
+   "author_profile": "https://github.com/rock-solid",
    "build": "tag-archive",
    "default_branch": "master",
-   "description": "With Raccoon, use a JSON or YAML file to manage WordPress theme features",
-   "download_url": "https://codeload.github.com/hiwelo/raccoon-plugin/zip/refs/tags/v1.4.3",
-   "homepage": "https://github.com/hiwelo/raccoon-plugin",
+   "description": "PWACommerce - WooCommerce Mobile Plugin for Progressive Web Apps & Hybrid Mobile Apps",
+   "download_url": "https://codeload.github.com/rock-solid/wordpress-pwacommerce/zip/refs/tags/0.5",
+   "homepage": "https://github.com/rock-solid/wordpress-pwacommerce",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2017-08-14 14:26:56",
-   "name": "Raccoon WordPress Plugin",
+   "last_updated": "2020-02-06 06:24:11",
+   "name": "PWAcommerce",
    "provider": "github",
-   "pushed_at": "2017-08-14T14:26:56Z",
+   "pushed_at": "2020-02-06T06:24:11Z",
    "requires": "6.0",
    "requires_php": "7.4",
-   "short_description": "With Raccoon, use a JSON or YAML file to manage WordPress theme features",
-   "slug": "hiwelo--raccoon-plugin",
+   "short_description": "PWACommerce - WooCommerce Mobile Plugin for Progressive Web Apps & Hybrid Mobile Apps",
+   "slug": "rock-solid--wordpress-pwacommerce",
    "stars": 20,
    "tags": [
-    "json",
-    "wordpress",
-    "wordpress-admin",
-    "wordpress-configuration",
-    "wordpress-development",
-    "yaml"
+    "pwa",
+    "reactjs",
+    "redux",
+    "semantic-ui-react",
+    "service-worker",
+    "woocommerce-plugin"
    ],
    "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "1.4.3"
+   "version": "0.5.0"
   },
   {
-   "author": "<a href=\"https://github.com/frankiejarrett\">frankiejarrett</a>",
-   "author_profile": "https://github.com/frankiejarrett",
+   "author": "<a href=\"https://github.com/Preciousomonze\">Preciousomonze</a>",
+   "author_profile": "https://github.com/Preciousomonze",
    "build": "tag-archive",
    "default_branch": "master",
-   "description": "Require certain users to change their passwords on a regular basis.",
-   "download_url": "https://codeload.github.com/frankiejarrett/expire-passwords/zip/refs/tags/0.6.0",
-   "homepage": "https://github.com/frankiejarrett/expire-passwords",
+   "description": "Forces validation of woocommerce phone field on checkout and billing address edit page",
+   "download_url": "https://codeload.github.com/Preciousomonze/woocommerce-phone-validator/zip/refs/tags/1.3.0",
+   "homepage": "https://github.com/Preciousomonze/woocommerce-phone-validator",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2023-06-01 07:26:18",
-   "name": "Expire Passwords",
+   "last_updated": "2023-10-29 08:38:55",
+   "name": "Phone Validator for WooCommerce",
    "provider": "github",
-   "pushed_at": "2023-06-01T07:26:18Z",
-   "requires": "6.0",
+   "pushed_at": "2023-10-29T08:38:55Z",
+   "requires": "5.0",
    "requires_php": "7.4",
-   "short_description": "Require certain users to change their passwords on a regular basis.",
-   "slug": "frankiejarrett--expire-passwords",
+   "short_description": "Forces validation of woocommerce phone field on checkout and billing address edit page",
+   "slug": "Preciousomonze--woocommerce-phone-validator",
    "stars": 20,
    "tags": [
-    "wordpress",
-    "wordpress-security"
+    "hacktoberfest",
+    "international-phone-validator",
+    "intltelinput",
+    "woocommerce-phone-validation",
+    "wordpress"
    ],
    "tested": "6.7",
    "topics": [
     "wordpress-plugin"
    ],
-   "version": "0.6.0"
-  },
-  {
-   "author": "<a href=\"https://github.com/builtbycactus\">builtbycactus</a>",
-   "author_profile": "https://github.com/builtbycactus",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "Adds the ability to fetch total post counts from WP-GraphQL",
-   "download_url": "https://codeload.github.com/builtbycactus/total-counts-for-wp-graphql/zip/refs/tags/0.0.2",
-   "homepage": "https://github.com/builtbycactus/total-counts-for-wp-graphql",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2022-08-31 16:29:17",
-   "name": "Total Counts for WPGraphQL",
-   "provider": "github",
-   "pushed_at": "2022-08-31T16:29:17Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Adds the ability to fetch total post counts from WP-GraphQL",
-   "slug": "builtbycactus--total-counts-for-wp-graphql",
-   "stars": 20,
-   "tags": [
-    "wordpress",
-    "wp-graphql"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "0.0.2"
+   "version": "1.3.0"
   },
   {
    "author": "<a href=\"https://github.com/jayhill90\">jayhill90</a>",
@@ -5391,40 +5458,6 @@
     "wordpress-plugin"
    ],
    "version": "1.0.0"
-  },
-  {
-   "author": "<a href=\"https://github.com/rock-solid\">rock-solid</a>",
-   "author_profile": "https://github.com/rock-solid",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "PWACommerce - WooCommerce Mobile Plugin for Progressive Web Apps & Hybrid Mobile Apps",
-   "download_url": "https://codeload.github.com/rock-solid/wordpress-pwacommerce/zip/refs/tags/0.5",
-   "homepage": "https://github.com/rock-solid/wordpress-pwacommerce",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2020-02-06 06:24:11",
-   "name": "PWAcommerce",
-   "provider": "github",
-   "pushed_at": "2020-02-06T06:24:11Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "PWACommerce - WooCommerce Mobile Plugin for Progressive Web Apps & Hybrid Mobile Apps",
-   "slug": "rock-solid--wordpress-pwacommerce",
-   "stars": 20,
-   "tags": [
-    "pwa",
-    "reactjs",
-    "redux",
-    "semantic-ui-react",
-    "service-worker",
-    "woocommerce-plugin"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "0.5.0"
   },
   {
    "author": "<a href=\"https://github.com/krilor\">krilor</a>",
@@ -5486,39 +5519,6 @@
     "wordpress-plugin"
    ],
    "version": "4.1.1"
-  },
-  {
-   "author": "<a href=\"https://github.com/Preciousomonze\">Preciousomonze</a>",
-   "author_profile": "https://github.com/Preciousomonze",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "Forces validation of woocommerce phone field on checkout and billing address edit page",
-   "download_url": "https://codeload.github.com/Preciousomonze/woocommerce-phone-validator/zip/refs/tags/1.3.0",
-   "homepage": "https://github.com/Preciousomonze/woocommerce-phone-validator",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2023-10-29 08:38:55",
-   "name": "Phone Validator for WooCommerce",
-   "provider": "github",
-   "pushed_at": "2023-10-29T08:38:55Z",
-   "requires": "5.0",
-   "requires_php": "7.4",
-   "short_description": "Forces validation of woocommerce phone field on checkout and billing address edit page",
-   "slug": "Preciousomonze--woocommerce-phone-validator",
-   "stars": 20,
-   "tags": [
-    "hacktoberfest",
-    "international-phone-validator",
-    "intltelinput",
-    "woocommerce-phone-validation",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-plugin"
-   ],
-   "version": "1.3.0"
   }
  ]
 }

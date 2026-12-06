@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-05T15:01:05Z",
+ "generated_at": "2026-12-06T15:00:26Z",
  "truncated": false,
  "themes": [
   {
@@ -57,7 +57,7 @@
    "requires_php": "7.4",
    "short_description": "A WordPress theme that is built with AI-assisted reading features, colorful, user-friendly, well-rounded, and rich in functionalities. Support Chinese",
    "slug": "mirai-mamori--Sakurairo",
-   "stars": 4083,
+   "stars": 4084,
    "tags": [
     "ai-assisted",
     "ai-assisted-reading",
@@ -128,7 +128,7 @@
    "requires_php": "7.4",
    "short_description": ":art: 一款基于WordPress开发的高颜值的自适应主题，支持白天与黑夜模式/无刷新加载/第三方登录等众多功能 | A high-value adaptive theme based on WordPress, supports light and dark modes, no refresh",
    "slug": "Licoy--wordpress-theme-puock",
-   "stars": 2978,
+   "stars": 2979,
    "tags": [
     "bootstrap",
     "chatgpt",
@@ -468,33 +468,33 @@
    "version": "0.4.1"
   },
   {
+   "slug": "friend-nicen--theme-document",
+   "name": "Document",
+   "version": "1.2.108",
    "author": "<a href=\"https://github.com/friend-nicen\">friend-nicen</a>",
    "author_profile": "https://github.com/friend-nicen",
-   "build": "tag-archive",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Document主题，一款专为做笔记而开发的wordpress主题",
    "description": "Document主题，一款专为做笔记而开发的wordpress主题",
    "download_url": "https://codeload.github.com/friend-nicen/theme-document/zip/refs/tags/1.2.108",
    "homepage": "https://github.com/friend-nicen/theme-document",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-11-19 08:56:47",
-   "name": "Document",
-   "provider": "github",
-   "pushed_at": "2026-11-19T08:56:47Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Document主题，一款专为做笔记而开发的wordpress主题",
-   "slug": "friend-nicen--theme-document",
-   "stars": 348,
+   "last_updated": "2026-12-06 13:39:46",
    "tags": [
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "1.2.108"
+   "stars": 348,
+   "pushed_at": "2026-12-06T13:39:46Z",
+   "provider": "github",
+   "build": "tag-archive",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
@@ -1228,34 +1228,34 @@
    "version": "3.1.1"
   },
   {
+   "slug": "ItalyStrap--italystrap",
+   "name": "ItalyStrap",
+   "version": "3.0.5",
    "author": "<a href=\"https://github.com/ItalyStrap\">ItalyStrap</a>",
    "author_profile": "https://github.com/ItalyStrap",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
    "description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
    "download_url": "https://github.com/ItalyStrap/italystrap/releases/download/3.0.5/ItalyStrap.3.0.5.zip",
    "homepage": "https://github.com/ItalyStrap/italystrap",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-03 03:21:50",
-   "name": "ItalyStrap",
-   "provider": "github",
-   "pushed_at": "2026-12-03T03:21:50Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
-   "slug": "ItalyStrap--italystrap",
-   "stars": 49,
+   "last_updated": "2026-12-05 16:18:53",
    "tags": [
     "wordpress",
     "wordpress-theme-framework"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "3.0.5"
+   "stars": 49,
+   "pushed_at": "2026-12-05T16:18:53Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1881,7 +1881,7 @@
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-04 17:41:53",
+   "last_updated": "2026-12-05 21:48:06",
    "tags": [
     "scouting",
     "uk-scouts",
@@ -1891,7 +1891,7 @@
     "wordpress-theme"
    ],
    "stars": 23,
-   "pushed_at": "2026-12-04T17:41:53Z",
+   "pushed_at": "2026-12-05T21:48:06Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "master"
