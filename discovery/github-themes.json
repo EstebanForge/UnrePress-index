@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-06T15:00:26Z",
+ "generated_at": "2026-12-07T18:04:07Z",
  "truncated": false,
  "themes": [
   {
@@ -23,7 +23,7 @@
    "requires_php": "7.4",
    "short_description": "📖 Argon - 一个轻盈、简洁的 WordPress 主题",
    "slug": "solstice23--argon-theme",
-   "stars": 5602,
+   "stars": 5601,
    "tags": [
     "argon",
     "argon-theme",
@@ -57,7 +57,7 @@
    "requires_php": "7.4",
    "short_description": "A WordPress theme that is built with AI-assisted reading features, colorful, user-friendly, well-rounded, and rich in functionalities. Support Chinese",
    "slug": "mirai-mamori--Sakurairo",
-   "stars": 4084,
+   "stars": 4082,
    "tags": [
     "ai-assisted",
     "ai-assisted-reading",
@@ -174,7 +174,7 @@
    "requires_php": "7.4",
    "short_description": "WordPress 版 WebStack 导航主题 https://nav.iowen.cn",
    "slug": "owen0o0--WebStack",
-   "stars": 2497,
+   "stars": 2499,
    "tags": [
     "bookmark",
     "dao-hang",
@@ -249,7 +249,7 @@
    "requires_php": "7.4",
    "short_description": "MDx - Material Design WordPress Theme",
    "slug": "yrccondor--mdx",
-   "stars": 1002,
+   "stars": 1003,
    "tags": [
     "material-design",
     "php"
@@ -468,15 +468,10 @@
    "version": "0.4.1"
   },
   {
-   "slug": "friend-nicen--theme-document",
-   "name": "Document",
-   "version": "1.2.108",
    "author": "<a href=\"https://github.com/friend-nicen\">friend-nicen</a>",
    "author_profile": "https://github.com/friend-nicen",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "Document主题，一款专为做笔记而开发的wordpress主题",
+   "build": "tag-archive",
+   "default_branch": "master",
    "description": "Document主题，一款专为做笔记而开发的wordpress主题",
    "download_url": "https://codeload.github.com/friend-nicen/theme-document/zip/refs/tags/1.2.108",
    "homepage": "https://github.com/friend-nicen/theme-document",
@@ -484,17 +479,22 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-06 13:39:46",
+   "name": "Document",
+   "provider": "github",
+   "pushed_at": "2026-12-06T13:39:46Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Document主题，一款专为做笔记而开发的wordpress主题",
+   "slug": "friend-nicen--theme-document",
+   "stars": 348,
    "tags": [
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "stars": 348,
-   "pushed_at": "2026-12-06T13:39:46Z",
-   "provider": "github",
-   "build": "tag-archive",
-   "default_branch": "master"
+   "version": "1.2.108"
   },
   {
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
@@ -1000,39 +1000,6 @@
    "version": "2.6.3"
   },
   {
-   "author": "<a href=\"https://github.com/sukiwp\">sukiwp</a>",
-   "author_profile": "https://github.com/sukiwp",
-   "build": "release-asset",
-   "default_branch": "master",
-   "description": "A flexible and lightweight WordPress theme for blogs, WooCommerce, and other purposes",
-   "download_url": "https://github.com/sukiwp/suki/releases/download/1.3.7/suki-1.3.7.zip",
-   "homepage": "https://github.com/sukiwp/suki",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2023-09-06 03:57:04",
-   "name": "Suki",
-   "provider": "github",
-   "pushed_at": "2023-09-06T03:57:04Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A flexible and lightweight WordPress theme for blogs, WooCommerce, and other purposes",
-   "slug": "sukiwp--suki",
-   "stars": 76,
-   "tags": [
-    "elementor",
-    "free-wordpress-theme",
-    "gutenberg",
-    "woocommerce",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "1.3.7"
-  },
-  {
    "author": "<a href=\"https://github.com/saltnpixels\">saltnpixels</a>",
    "author_profile": "https://github.com/saltnpixels",
    "build": "tag-archive",
@@ -1061,6 +1028,73 @@
     "wordpress-theme"
    ],
    "version": "4.0.1"
+  },
+  {
+   "author": "<a href=\"https://github.com/sukiwp\">sukiwp</a>",
+   "author_profile": "https://github.com/sukiwp",
+   "build": "release-asset",
+   "default_branch": "master",
+   "description": "A flexible and lightweight WordPress theme for blogs, WooCommerce, and other purposes",
+   "download_url": "https://github.com/sukiwp/suki/releases/download/1.3.7/suki-1.3.7.zip",
+   "homepage": "https://github.com/sukiwp/suki",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2023-09-06 03:57:04",
+   "name": "Suki",
+   "provider": "github",
+   "pushed_at": "2023-09-06T03:57:04Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A flexible and lightweight WordPress theme for blogs, WooCommerce, and other purposes",
+   "slug": "sukiwp--suki",
+   "stars": 75,
+   "tags": [
+    "elementor",
+    "free-wordpress-theme",
+    "gutenberg",
+    "woocommerce",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "1.3.7"
+  },
+  {
+   "author": "<a href=\"https://github.com/siteorigin\">siteorigin</a>",
+   "author_profile": "https://github.com/siteorigin",
+   "build": "tag-archive",
+   "default_branch": "develop",
+   "description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page layouts, Smart Slider 3 for big beautiful sliders and WooCommerce to help you sell online. Vantage is fully responsive and retina ready. Use it to start a business site, portfolio or online store.",
+   "download_url": "https://codeload.github.com/siteorigin/vantage/zip/refs/tags/1.20.33",
+   "homepage": "https://github.com/siteorigin/vantage",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-01 10:31:43",
+   "name": "Vantage",
+   "provider": "github",
+   "pushed_at": "2026-12-01T10:31:43Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page ",
+   "slug": "siteorigin--vantage",
+   "stars": 70,
+   "tags": [
+    "jetpack",
+    "page-builder",
+    "theme",
+    "widgets-bundle",
+    "woocommerce-theme",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "1.20.33"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1100,40 +1134,6 @@
     "wordpress-theme"
    ],
    "version": "3.1.2"
-  },
-  {
-   "author": "<a href=\"https://github.com/siteorigin\">siteorigin</a>",
-   "author_profile": "https://github.com/siteorigin",
-   "build": "tag-archive",
-   "default_branch": "develop",
-   "description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page layouts, Smart Slider 3 for big beautiful sliders and WooCommerce to help you sell online. Vantage is fully responsive and retina ready. Use it to start a business site, portfolio or online store.",
-   "download_url": "https://codeload.github.com/siteorigin/vantage/zip/refs/tags/1.20.33",
-   "homepage": "https://github.com/siteorigin/vantage",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-01 10:31:43",
-   "name": "Vantage",
-   "provider": "github",
-   "pushed_at": "2026-12-01T10:31:43Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page ",
-   "slug": "siteorigin--vantage",
-   "stars": 70,
-   "tags": [
-    "jetpack",
-    "page-builder",
-    "theme",
-    "widgets-bundle",
-    "woocommerce-theme",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "1.20.33"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1243,7 +1243,7 @@
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-05 16:18:53",
+   "last_updated": "2026-12-07 03:08:58",
    "tags": [
     "wordpress",
     "wordpress-theme-framework"
@@ -1252,7 +1252,7 @@
     "wordpress-theme"
    ],
    "stars": 49,
-   "pushed_at": "2026-12-05T16:18:53Z",
+   "pushed_at": "2026-12-07T03:08:58Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "master"
@@ -1658,6 +1658,38 @@
    "version": "1.9.0"
   },
   {
+   "author": "<a href=\"https://github.com/AvanamOrg\">AvanamOrg</a>",
+   "author_profile": "https://github.com/AvanamOrg",
+   "build": "tag-archive",
+   "default_branch": "main",
+   "description": "Avanam is Starter WordPress WooCommerce Theme Created for Theme Developers",
+   "download_url": "https://codeload.github.com/AvanamOrg/avanam/zip/refs/tags/v1.6.0",
+   "homepage": "https://github.com/AvanamOrg/avanam",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-08-11 11:21:19",
+   "name": "Avanam",
+   "provider": "github",
+   "pushed_at": "2026-08-11T11:21:19Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Avanam is Starter WordPress WooCommerce Theme Created for Theme Developers",
+   "slug": "AvanamOrg--avanam",
+   "stars": 28,
+   "tags": [
+    "woocommerce",
+    "woocommerce-theme",
+    "wordpress",
+    "wordpress-development"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "1.6.0"
+  },
+  {
    "author": "<a href=\"https://github.com/littlebizzy\">littlebizzy</a>",
    "author_profile": "https://github.com/littlebizzy",
    "build": "tag-archive",
@@ -1695,38 +1727,6 @@
     "wordpress-theme"
    ],
    "version": "0.3.282"
-  },
-  {
-   "author": "<a href=\"https://github.com/AvanamOrg\">AvanamOrg</a>",
-   "author_profile": "https://github.com/AvanamOrg",
-   "build": "tag-archive",
-   "default_branch": "main",
-   "description": "Avanam is Starter WordPress WooCommerce Theme Created for Theme Developers",
-   "download_url": "https://codeload.github.com/AvanamOrg/avanam/zip/refs/tags/v1.6.0",
-   "homepage": "https://github.com/AvanamOrg/avanam",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-08-11 11:21:19",
-   "name": "Avanam",
-   "provider": "github",
-   "pushed_at": "2026-08-11T11:21:19Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Avanam is Starter WordPress WooCommerce Theme Created for Theme Developers",
-   "slug": "AvanamOrg--avanam",
-   "stars": 28,
-   "tags": [
-    "woocommerce",
-    "woocommerce-theme",
-    "wordpress",
-    "wordpress-development"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "1.6.0"
   },
   {
    "author": "<a href=\"https://github.com/christophery\">christophery</a>",
@@ -1866,15 +1866,10 @@
    "version": "1.0.2"
   },
   {
-   "slug": "JackFurby--Bootscout-theme",
-   "name": "Bootscout-theme",
-   "version": "3.1.0",
    "author": "<a href=\"https://github.com/JackFurby\">JackFurby</a>",
    "author_profile": "https://github.com/JackFurby",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "A simple WordPress theme for scout based websites with full-site editing support",
+   "build": "release-asset",
+   "default_branch": "master",
    "description": "A simple WordPress theme for scout based websites with full-site editing support",
    "download_url": "https://github.com/JackFurby/Bootscout-theme/releases/download/3.1/Bootscout-theme-3.1.zip",
    "homepage": "https://github.com/JackFurby/Bootscout-theme",
@@ -1882,19 +1877,24 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-05 21:48:06",
+   "name": "Bootscout-theme",
+   "provider": "github",
+   "pushed_at": "2026-12-05T21:48:06Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A simple WordPress theme for scout based websites with full-site editing support",
+   "slug": "JackFurby--Bootscout-theme",
+   "stars": 23,
    "tags": [
     "scouting",
     "uk-scouts",
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "stars": 23,
-   "pushed_at": "2026-12-05T21:48:06Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "master"
+   "version": "3.1.0"
   },
   {
    "author": "<a href=\"https://github.com/mustafauysal\">mustafauysal</a>",
