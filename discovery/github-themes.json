@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-08T17:33:31Z",
+ "generated_at": "2026-12-09T19:51:50Z",
  "truncated": false,
  "themes": [
   {
@@ -23,7 +23,7 @@
    "requires_php": "7.4",
    "short_description": "📖 Argon - 一个轻盈、简洁的 WordPress 主题",
    "slug": "solstice23--argon-theme",
-   "stars": 5602,
+   "stars": 5603,
    "tags": [
     "argon",
     "argon-theme",
@@ -57,7 +57,7 @@
    "requires_php": "7.4",
    "short_description": "A WordPress theme that is built with AI-assisted reading features, colorful, user-friendly, well-rounded, and rich in functionalities. Support Chinese",
    "slug": "mirai-mamori--Sakurairo",
-   "stars": 4082,
+   "stars": 4083,
    "tags": [
     "ai-assisted",
     "ai-assisted-reading",
@@ -128,7 +128,7 @@
    "requires_php": "7.4",
    "short_description": ":art: 一款基于WordPress开发的高颜值的自适应主题，支持白天与黑夜模式/无刷新加载/第三方登录等众多功能 | A high-value adaptive theme based on WordPress, supports light and dark modes, no refresh",
    "slug": "Licoy--wordpress-theme-puock",
-   "stars": 2979,
+   "stars": 2982,
    "tags": [
     "bootstrap",
     "chatgpt",
@@ -308,7 +308,7 @@
    "requires_php": "7.4",
    "short_description": "The ultimate WordPress block theme for website designers and developers.",
    "slug": "wpengine--frost",
-   "stars": 631,
+   "stars": 630,
    "tags": [
     "block-theme",
     "wordpress",
@@ -524,6 +524,45 @@
    "version": "0.9.3"
   },
   {
+   "author": "<a href=\"https://github.com/Tetrakern\">Tetrakern</a>",
+   "author_profile": "https://github.com/Tetrakern",
+   "build": "release-asset",
+   "default_branch": "main",
+   "description": "A web fiction theme for WordPress.",
+   "download_url": "https://github.com/Tetrakern/fictioneer/releases/download/v5.35.3/fictioneer-v5.35.3.zip",
+   "homepage": "https://github.com/Tetrakern/fictioneer",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-08-25 19:31:23",
+   "name": "Fictioneer",
+   "provider": "github",
+   "pushed_at": "2026-08-25T19:31:23Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A web fiction theme for WordPress.",
+   "slug": "Tetrakern--fictioneer",
+   "stars": 197,
+   "tags": [
+    "creative-writing",
+    "epub",
+    "fanfiction",
+    "fiction",
+    "lightnovel",
+    "novel",
+    "php",
+    "theme",
+    "web-fiction",
+    "webnovel",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "5.35.3"
+  },
+  {
    "author": "<a href=\"https://github.com/puikinsh\">puikinsh</a>",
    "author_profile": "https://github.com/puikinsh",
    "build": "release-asset",
@@ -569,45 +608,6 @@
     "wordpress-theme"
    ],
    "version": "2.2.8"
-  },
-  {
-   "author": "<a href=\"https://github.com/Tetrakern\">Tetrakern</a>",
-   "author_profile": "https://github.com/Tetrakern",
-   "build": "release-asset",
-   "default_branch": "main",
-   "description": "A web fiction theme for WordPress.",
-   "download_url": "https://github.com/Tetrakern/fictioneer/releases/download/v5.35.3/fictioneer-v5.35.3.zip",
-   "homepage": "https://github.com/Tetrakern/fictioneer",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-08-25 19:31:23",
-   "name": "Fictioneer",
-   "provider": "github",
-   "pushed_at": "2026-08-25T19:31:23Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A web fiction theme for WordPress.",
-   "slug": "Tetrakern--fictioneer",
-   "stars": 196,
-   "tags": [
-    "creative-writing",
-    "epub",
-    "fanfiction",
-    "fiction",
-    "lightnovel",
-    "novel",
-    "php",
-    "theme",
-    "web-fiction",
-    "webnovel",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "5.35.3"
   },
   {
    "author": "<a href=\"https://github.com/michaelliunsky\">michaelliunsky</a>",
@@ -1228,34 +1228,34 @@
    "version": "3.1.1"
   },
   {
+   "slug": "ItalyStrap--italystrap",
+   "name": "ItalyStrap",
+   "version": "3.0.5",
    "author": "<a href=\"https://github.com/ItalyStrap\">ItalyStrap</a>",
    "author_profile": "https://github.com/ItalyStrap",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
    "description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
    "download_url": "https://github.com/ItalyStrap/italystrap/releases/download/3.0.5/ItalyStrap.3.0.5.zip",
    "homepage": "https://github.com/ItalyStrap/italystrap",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-07 03:08:58",
-   "name": "ItalyStrap",
-   "provider": "github",
-   "pushed_at": "2026-12-07T03:08:58Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
-   "slug": "ItalyStrap--italystrap",
-   "stars": 49,
+   "last_updated": "2026-12-09 14:55:57",
    "tags": [
     "wordpress",
     "wordpress-theme-framework"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "3.0.5"
+   "stars": 49,
+   "pushed_at": "2026-12-09T14:55:57Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1343,6 +1343,41 @@
    "version": "1.2.0"
   },
   {
+   "author": "<a href=\"https://github.com/pixelgrade\">pixelgrade</a>",
+   "author_profile": "https://github.com/pixelgrade",
+   "build": "release-asset",
+   "default_branch": "master",
+   "description": "This is the free version of Rosa 2, the #1 best selling restaurant WordPress theme, built to help small businesses shape an appealing online experience.",
+   "download_url": "https://github.com/pixelgrade/rosa2-lite/releases/download/1.3.1/rosa2-lite-1-3-1.zip",
+   "homepage": "https://github.com/pixelgrade/rosa2-lite",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2022-12-05 05:12:30",
+   "name": "Rosa2 Lite",
+   "provider": "github",
+   "pushed_at": "2022-12-05T05:12:30Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "This is the free version of Rosa 2, the #1 best selling restaurant WordPress theme, built to help small businesses shape an appealing online experienc",
+   "slug": "pixelgrade--rosa2-lite",
+   "stars": 37,
+   "tags": [
+    "business-website",
+    "gutenberg-compatible",
+    "gutenberg-theme",
+    "presentation-website",
+    "restaurant-website",
+    "wordpress",
+    "wordpress-blocks"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "1.3.1"
+  },
+  {
    "author": "<a href=\"https://github.com/chyvak1831\">chyvak1831</a>",
    "author_profile": "https://github.com/chyvak1831",
    "build": "tag-archive",
@@ -1378,41 +1413,6 @@
     "wordpress-theme"
    ],
    "version": "2.0.1"
-  },
-  {
-   "author": "<a href=\"https://github.com/pixelgrade\">pixelgrade</a>",
-   "author_profile": "https://github.com/pixelgrade",
-   "build": "release-asset",
-   "default_branch": "master",
-   "description": "This is the free version of Rosa 2, the #1 best selling restaurant WordPress theme, built to help small businesses shape an appealing online experience.",
-   "download_url": "https://github.com/pixelgrade/rosa2-lite/releases/download/1.3.1/rosa2-lite-1-3-1.zip",
-   "homepage": "https://github.com/pixelgrade/rosa2-lite",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2022-12-05 05:12:30",
-   "name": "Rosa2 Lite",
-   "provider": "github",
-   "pushed_at": "2022-12-05T05:12:30Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "This is the free version of Rosa 2, the #1 best selling restaurant WordPress theme, built to help small businesses shape an appealing online experienc",
-   "slug": "pixelgrade--rosa2-lite",
-   "stars": 36,
-   "tags": [
-    "business-website",
-    "gutenberg-compatible",
-    "gutenberg-theme",
-    "presentation-website",
-    "restaurant-website",
-    "wordpress",
-    "wordpress-blocks"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "1.3.1"
   },
   {
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
