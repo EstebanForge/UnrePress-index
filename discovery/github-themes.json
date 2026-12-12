@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-11T22:46:10Z",
+ "generated_at": "2026-12-12T21:24:57Z",
  "truncated": false,
  "themes": [
   {
@@ -23,7 +23,7 @@
    "requires_php": "7.4",
    "short_description": "📖 Argon - 一个轻盈、简洁的 WordPress 主题",
    "slug": "solstice23--argon-theme",
-   "stars": 5605,
+   "stars": 5606,
    "tags": [
     "argon",
     "argon-theme",
@@ -80,7 +80,7 @@
   {
    "slug": "afragen--git-updater",
    "name": "Git Updater",
-   "version": "15.0.1",
+   "version": "15.0.2",
    "author": "<a href=\"https://github.com/afragen\">afragen</a>",
    "author_profile": "https://github.com/afragen",
    "requires": "5.9",
@@ -88,12 +88,12 @@
    "requires_php": "8.0",
    "short_description": "This WP plugin will update GitHub, Bitbucket, GitLab, and Gitea hosted plugins and themes",
    "description": "This WP plugin will update GitHub, Bitbucket, GitLab, and Gitea hosted plugins and themes",
-   "download_url": "https://github.com/afragen/git-updater/releases/download/15.0.1/git-updater-15.0.1.zip",
+   "download_url": "https://github.com/afragen/git-updater/releases/download/15.0.2/git-updater-15.0.2.zip",
    "homepage": "https://github.com/afragen/git-updater",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-11 06:05:10",
+   "last_updated": "2026-12-12 18:35:17",
    "tags": [
     "git",
     "language-pack",
@@ -104,7 +104,7 @@
     "wordpress-theme"
    ],
    "stars": 3321,
-   "pushed_at": "2026-12-11T06:05:10Z",
+   "pushed_at": "2026-12-12T18:35:17Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "develop"
@@ -128,7 +128,7 @@
    "requires_php": "7.4",
    "short_description": ":art: 一款基于WordPress开发的高颜值的自适应主题，支持白天与黑夜模式/无刷新加载/第三方登录等众多功能 | A high-value adaptive theme based on WordPress, supports light and dark modes, no refresh",
    "slug": "Licoy--wordpress-theme-puock",
-   "stars": 2982,
+   "stars": 2981,
    "tags": [
     "bootstrap",
     "chatgpt",
@@ -497,31 +497,31 @@
    "version": "1.2.108"
   },
   {
+   "slug": "bigfa--Farallon",
+   "name": "Farallon",
+   "version": "0.10.0",
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
    "author_profile": "https://github.com/bigfa",
-   "build": "tag-archive",
-   "default_branch": "main",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "📓 single column wordpress theme",
    "description": "📓 single column wordpress theme",
-   "download_url": "https://codeload.github.com/bigfa/Farallon/zip/refs/tags/v0.9.3",
+   "download_url": "https://codeload.github.com/bigfa/Farallon/zip/refs/tags/v0.10.0",
    "homepage": "https://github.com/bigfa/Farallon",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2025-08-05 15:59:28",
-   "name": "Farallon",
-   "provider": "github",
-   "pushed_at": "2025-08-05T15:59:28Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "📓 single column wordpress theme",
-   "slug": "bigfa--Farallon",
-   "stars": 246,
+   "last_updated": "2026-12-12 04:11:14",
    "tags": [],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "0.9.3"
+   "stars": 246,
+   "pushed_at": "2026-12-12T04:11:14Z",
+   "provider": "github",
+   "build": "tag-archive",
+   "default_branch": "main"
   },
   {
    "slug": "Tetrakern--fictioneer",
@@ -539,7 +539,7 @@
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-10 23:08:43",
+   "last_updated": "2026-12-12 17:54:36",
    "tags": [
     "creative-writing",
     "epub",
@@ -557,7 +557,7 @@
     "wordpress-theme"
    ],
    "stars": 197,
-   "pushed_at": "2026-12-10T23:08:43Z",
+   "pushed_at": "2026-12-12T17:54:36Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "main"
@@ -643,31 +643,31 @@
    "version": "6.1.0"
   },
   {
+   "slug": "bigfa--Puma",
+   "name": "Puma",
+   "version": "6.1.0",
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
    "author_profile": "https://github.com/bigfa",
-   "build": "tag-archive",
-   "default_branch": "main",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "✍️ single column wordpress theme",
    "description": "✍️ single column wordpress theme",
-   "download_url": "https://codeload.github.com/bigfa/Puma/zip/refs/tags/v6.0.2",
+   "download_url": "https://codeload.github.com/bigfa/Puma/zip/refs/tags/v6.1.0",
    "homepage": "https://github.com/bigfa/Puma",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2025-08-26 03:30:50",
-   "name": "Puma",
-   "provider": "github",
-   "pushed_at": "2025-08-26T03:30:50Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "✍️ single column wordpress theme",
-   "slug": "bigfa--Puma",
-   "stars": 168,
+   "last_updated": "2026-12-12 04:11:20",
    "tags": [],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "6.0.2"
+   "stars": 168,
+   "pushed_at": "2026-12-12T04:11:20Z",
+   "provider": "github",
+   "build": "tag-archive",
+   "default_branch": "main"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1228,34 +1228,34 @@
    "version": "3.1.1"
   },
   {
+   "slug": "ItalyStrap--italystrap",
+   "name": "ItalyStrap",
+   "version": "3.0.5",
    "author": "<a href=\"https://github.com/ItalyStrap\">ItalyStrap</a>",
    "author_profile": "https://github.com/ItalyStrap",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
    "description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
    "download_url": "https://github.com/ItalyStrap/italystrap/releases/download/3.0.5/ItalyStrap.3.0.5.zip",
    "homepage": "https://github.com/ItalyStrap/italystrap",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-09 14:55:57",
-   "name": "ItalyStrap",
-   "provider": "github",
-   "pushed_at": "2026-12-09T14:55:57Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "ItalyStrap is a WordPress theme Framework for awesome website, it is all developed in OOP, you can extend it with a child theme and is FSE compatible",
-   "slug": "ItalyStrap--italystrap",
-   "stars": 49,
+   "last_updated": "2026-12-12 12:01:16",
    "tags": [
     "wordpress",
     "wordpress-theme-framework"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "3.0.5"
+   "stars": 49,
+   "pushed_at": "2026-12-12T12:01:16Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1287,31 +1287,31 @@
    "version": "2.3.0"
   },
   {
+   "slug": "bigfa--hera",
+   "name": "Hera",
+   "version": "0.4.0",
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
    "author_profile": "https://github.com/bigfa",
-   "build": "tag-archive",
-   "default_branch": "develop",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "✏️ wordpress theme for blogger",
    "description": "✏️ wordpress theme for blogger",
-   "download_url": "https://codeload.github.com/bigfa/hera/zip/refs/tags/v0.3.2",
+   "download_url": "https://codeload.github.com/bigfa/hera/zip/refs/tags/v0.4.0",
    "homepage": "https://github.com/bigfa/hera",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2025-08-07 16:54:14",
-   "name": "Hera",
-   "provider": "github",
-   "pushed_at": "2025-08-07T16:54:14Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "✏️ wordpress theme for blogger",
-   "slug": "bigfa--hera",
-   "stars": 42,
+   "last_updated": "2026-12-12 04:12:31",
    "tags": [],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "0.3.2"
+   "stars": 42,
+   "pushed_at": "2026-12-12T04:12:31Z",
+   "provider": "github",
+   "build": "tag-archive",
+   "default_branch": "develop"
   },
   {
    "author": "<a href=\"https://github.com/sdg32\">sdg32</a>",
@@ -1534,31 +1534,31 @@
    "version": "0.3.12"
   },
   {
+   "slug": "bigfa--Coffin",
+   "name": "Coffin",
+   "version": "2.3.0",
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
    "author_profile": "https://github.com/bigfa",
-   "build": "tag-archive",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "a card style wordpress theme",
    "description": "a card style wordpress theme",
-   "download_url": "https://codeload.github.com/bigfa/Coffin/zip/refs/tags/v2.2.2",
+   "download_url": "https://codeload.github.com/bigfa/Coffin/zip/refs/tags/v2.3.0",
    "homepage": "https://github.com/bigfa/Coffin",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2025-08-09 07:31:32",
-   "name": "Coffin",
-   "provider": "github",
-   "pushed_at": "2025-08-09T07:31:32Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "a card style wordpress theme",
-   "slug": "bigfa--Coffin",
-   "stars": 31,
+   "last_updated": "2026-12-12 05:25:34",
    "tags": [],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "2.2.2"
+   "stars": 31,
+   "pushed_at": "2026-12-12T05:25:34Z",
+   "provider": "github",
+   "build": "tag-archive",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/rm-rf-run\">rm-rf-run</a>",
