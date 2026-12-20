@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-19T11:20:03Z",
+ "generated_at": "2026-12-20T11:28:28Z",
  "truncated": false,
  "themes": [
   {
@@ -249,7 +249,7 @@
    "requires_php": "7.4",
    "short_description": "MDx - Material Design WordPress Theme",
    "slug": "yrccondor--mdx",
-   "stars": 1002,
+   "stars": 1003,
    "tags": [
     "material-design",
     "php"
@@ -515,7 +515,7 @@
    "requires_php": "7.4",
    "short_description": "📓 single column wordpress theme",
    "slug": "bigfa--Farallon",
-   "stars": 246,
+   "stars": 245,
    "tags": [],
    "tested": "6.7",
    "topics": [
@@ -571,25 +571,22 @@
    "version": "2.2.8"
   },
   {
+   "slug": "Tetrakern--fictioneer",
+   "name": "Fictioneer",
+   "version": "5.35.4",
    "author": "<a href=\"https://github.com/Tetrakern\">Tetrakern</a>",
    "author_profile": "https://github.com/Tetrakern",
-   "build": "release-asset",
-   "default_branch": "main",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "A web fiction theme for WordPress.",
    "description": "A web fiction theme for WordPress.",
-   "download_url": "https://github.com/Tetrakern/fictioneer/releases/download/v5.35.3/fictioneer-v5.35.3.zip",
+   "download_url": "https://github.com/Tetrakern/fictioneer/releases/download/v5.35.4/fictioneer-v5.35.4.zip",
    "homepage": "https://github.com/Tetrakern/fictioneer",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-12 17:54:36",
-   "name": "Fictioneer",
-   "provider": "github",
-   "pushed_at": "2026-12-12T17:54:36Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A web fiction theme for WordPress.",
-   "slug": "Tetrakern--fictioneer",
-   "stars": 196,
+   "last_updated": "2026-12-19 20:24:31",
    "tags": [
     "creative-writing",
     "epub",
@@ -603,11 +600,14 @@
     "webnovel",
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "5.35.3"
+   "stars": 196,
+   "pushed_at": "2026-12-19T20:24:31Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "main"
   },
   {
    "author": "<a href=\"https://github.com/michaelliunsky\">michaelliunsky</a>",
@@ -1287,6 +1287,33 @@
    "version": "2.3.0"
   },
   {
+   "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
+   "author_profile": "https://github.com/bigfa",
+   "build": "tag-archive",
+   "default_branch": "develop",
+   "description": "✏️ wordpress theme for blogger",
+   "download_url": "https://codeload.github.com/bigfa/hera/zip/refs/tags/v0.4.0",
+   "homepage": "https://github.com/bigfa/hera",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-12 04:12:31",
+   "name": "Hera",
+   "provider": "github",
+   "pushed_at": "2026-12-12T04:12:31Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "✏️ wordpress theme for blogger",
+   "slug": "bigfa--hera",
+   "stars": 41,
+   "tags": [],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "0.4.0"
+  },
+  {
    "author": "<a href=\"https://github.com/sdg32\">sdg32</a>",
    "author_profile": "https://github.com/sdg32",
    "build": "release-asset",
@@ -1314,33 +1341,6 @@
     "wordpress-theme"
    ],
    "version": "1.2.0"
-  },
-  {
-   "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
-   "author_profile": "https://github.com/bigfa",
-   "build": "tag-archive",
-   "default_branch": "develop",
-   "description": "✏️ wordpress theme for blogger",
-   "download_url": "https://codeload.github.com/bigfa/hera/zip/refs/tags/v0.4.0",
-   "homepage": "https://github.com/bigfa/hera",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-12 04:12:31",
-   "name": "Hera",
-   "provider": "github",
-   "pushed_at": "2026-12-12T04:12:31Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "✏️ wordpress theme for blogger",
-   "slug": "bigfa--hera",
-   "stars": 41,
-   "tags": [],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "0.4.0"
   },
   {
    "author": "<a href=\"https://github.com/pixelgrade\">pixelgrade</a>",
