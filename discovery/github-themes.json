@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-25T12:55:41Z",
+ "generated_at": "2026-12-26T12:14:30Z",
  "truncated": false,
  "themes": [
   {
@@ -57,7 +57,7 @@
    "requires_php": "7.4",
    "short_description": "A WordPress theme that is built with AI-assisted reading features, colorful, user-friendly, well-rounded, and rich in functionalities. Support Chinese",
    "slug": "mirai-mamori--Sakurairo",
-   "stars": 4091,
+   "stars": 4092,
    "tags": [
     "ai-assisted",
     "ai-assisted-reading",
@@ -128,7 +128,7 @@
    "requires_php": "7.4",
    "short_description": ":art: 一款基于WordPress开发的高颜值的自适应主题，支持白天与黑夜模式/无刷新加载/第三方登录等众多功能 | A high-value adaptive theme based on WordPress, supports light and dark modes, no refresh",
    "slug": "Licoy--wordpress-theme-puock",
-   "stars": 2982,
+   "stars": 2980,
    "tags": [
     "bootstrap",
     "chatgpt",
@@ -174,7 +174,7 @@
    "requires_php": "7.4",
    "short_description": "WordPress 版 WebStack 导航主题 https://nav.iowen.cn",
    "slug": "owen0o0--WebStack",
-   "stars": 2498,
+   "stars": 2496,
    "tags": [
     "bookmark",
     "dao-hang",
@@ -909,6 +909,40 @@
     "wordpress-theme"
    ],
    "version": "1.4.1"
+  },
+  {
+   "slug": "DediData--fold",
+   "name": "Fold",
+   "version": "5.20.0",
+   "author": "<a href=\"https://github.com/DediData\">DediData</a>",
+   "author_profile": "https://github.com/DediData",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme ",
+   "description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme including Business sites, WooCommerce powered site (eshop). Fold supports RTL (Right To Left) Direction which means it supports all languages and also RTL languages like Persian, Arabic",
+   "download_url": "https://github.com/DediData/fold/releases/download/v5.20.0/fold.zip",
+   "homepage": "https://github.com/DediData/fold",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-26 10:11:43",
+   "tags": [
+    "wordpress",
+    "wordpress-site",
+    "wordpress-starter-theme",
+    "wordpress-theme-development",
+    "wordpress-theme-framework",
+    "wordpress-theme-options"
+   ],
+   "topics": [
+    "wordpress-theme"
+   ],
+   "stars": 103,
+   "pushed_at": "2026-12-26T10:11:43Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "main"
   },
   {
    "author": "<a href=\"https://github.com/imjeff\">imjeff</a>",
