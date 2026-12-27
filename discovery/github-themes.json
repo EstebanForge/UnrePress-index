@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-26T12:14:30Z",
+ "generated_at": "2026-12-27T12:27:55Z",
  "truncated": false,
  "themes": [
   {
@@ -509,35 +509,6 @@
    "version": "0.4.1"
   },
   {
-   "author": "<a href=\"https://github.com/friend-nicen\">friend-nicen</a>",
-   "author_profile": "https://github.com/friend-nicen",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "Document主题，一款专为做笔记而开发的wordpress主题",
-   "download_url": "https://codeload.github.com/friend-nicen/theme-document/zip/refs/tags/1.2.108",
-   "homepage": "https://github.com/friend-nicen/theme-document",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-06 13:39:46",
-   "name": "Document",
-   "provider": "github",
-   "pushed_at": "2026-12-06T13:39:46Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Document主题，一款专为做笔记而开发的wordpress主题",
-   "slug": "friend-nicen--theme-document",
-   "stars": 348,
-   "tags": [
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "1.2.108"
-  },
-  {
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
    "author_profile": "https://github.com/bigfa",
    "build": "tag-archive",
@@ -913,7 +884,7 @@
   {
    "slug": "DediData--fold",
    "name": "Fold",
-   "version": "5.20.0",
+   "version": "5.35.3",
    "author": "<a href=\"https://github.com/DediData\">DediData</a>",
    "author_profile": "https://github.com/DediData",
    "requires": "6.0",
@@ -921,12 +892,12 @@
    "requires_php": "7.4",
    "short_description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme ",
    "description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme including Business sites, WooCommerce powered site (eshop). Fold supports RTL (Right To Left) Direction which means it supports all languages and also RTL languages like Persian, Arabic",
-   "download_url": "https://github.com/DediData/fold/releases/download/v5.20.0/fold.zip",
+   "download_url": "https://github.com/DediData/fold/releases/download/v5.35.3/fold.zip",
    "homepage": "https://github.com/DediData/fold",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-26 10:11:43",
+   "last_updated": "2026-12-27 12:26:11",
    "tags": [
     "wordpress",
     "wordpress-site",
@@ -939,7 +910,7 @@
     "wordpress-theme"
    ],
    "stars": 103,
-   "pushed_at": "2026-12-26T10:11:43Z",
+   "pushed_at": "2026-12-27T12:26:11Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "main"
@@ -1138,40 +1109,6 @@
    "version": "1.3.7"
   },
   {
-   "author": "<a href=\"https://github.com/siteorigin\">siteorigin</a>",
-   "author_profile": "https://github.com/siteorigin",
-   "build": "tag-archive",
-   "default_branch": "develop",
-   "description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page layouts, Smart Slider 3 for big beautiful sliders and WooCommerce to help you sell online. Vantage is fully responsive and retina ready. Use it to start a business site, portfolio or online store.",
-   "download_url": "https://codeload.github.com/siteorigin/vantage/zip/refs/tags/1.20.33",
-   "homepage": "https://github.com/siteorigin/vantage",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-01 10:31:43",
-   "name": "Vantage",
-   "provider": "github",
-   "pushed_at": "2026-12-01T10:31:43Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page ",
-   "slug": "siteorigin--vantage",
-   "stars": 70,
-   "tags": [
-    "jetpack",
-    "page-builder",
-    "theme",
-    "widgets-bundle",
-    "woocommerce-theme",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "1.20.33"
-  },
-  {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
    "author_profile": "https://github.com/ColorlibHQ",
    "build": "release-asset",
@@ -1209,6 +1146,40 @@
     "wordpress-theme"
    ],
    "version": "3.2.1"
+  },
+  {
+   "author": "<a href=\"https://github.com/siteorigin\">siteorigin</a>",
+   "author_profile": "https://github.com/siteorigin",
+   "build": "tag-archive",
+   "default_branch": "develop",
+   "description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page layouts, Smart Slider 3 for big beautiful sliders and WooCommerce to help you sell online. Vantage is fully responsive and retina ready. Use it to start a business site, portfolio or online store.",
+   "download_url": "https://codeload.github.com/siteorigin/vantage/zip/refs/tags/1.20.33",
+   "homepage": "https://github.com/siteorigin/vantage",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-01 10:31:43",
+   "name": "Vantage",
+   "provider": "github",
+   "pushed_at": "2026-12-01T10:31:43Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Vantage is a flexible multipurpose theme. Its strength lies in its tight integration with some powerful plugins like Page Builder for responsive page ",
+   "slug": "siteorigin--vantage",
+   "stars": 70,
+   "tags": [
+    "jetpack",
+    "page-builder",
+    "theme",
+    "widgets-bundle",
+    "woocommerce-theme",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "1.20.33"
   },
   {
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
@@ -1582,33 +1553,6 @@
    "version": "1.0.0"
   },
   {
-   "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
-   "author_profile": "https://github.com/bigfa",
-   "build": "tag-archive",
-   "default_branch": "master",
-   "description": "a card style wordpress theme",
-   "download_url": "https://codeload.github.com/bigfa/Coffin/zip/refs/tags/v2.3.0",
-   "homepage": "https://github.com/bigfa/Coffin",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-12 05:25:34",
-   "name": "Coffin",
-   "provider": "github",
-   "pushed_at": "2026-12-12T05:25:34Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "a card style wordpress theme",
-   "slug": "bigfa--Coffin",
-   "stars": 31,
-   "tags": [],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "2.3.0"
-  },
-  {
    "author": "<a href=\"https://github.com/blockifywp\">blockifywp</a>",
    "author_profile": "https://github.com/blockifywp",
    "build": "tag-archive",
@@ -1634,6 +1578,33 @@
     "wordpress-theme"
    ],
    "version": "0.3.12"
+  },
+  {
+   "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
+   "author_profile": "https://github.com/bigfa",
+   "build": "tag-archive",
+   "default_branch": "master",
+   "description": "a card style wordpress theme",
+   "download_url": "https://codeload.github.com/bigfa/Coffin/zip/refs/tags/v2.3.0",
+   "homepage": "https://github.com/bigfa/Coffin",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-12 05:25:34",
+   "name": "Coffin",
+   "provider": "github",
+   "pushed_at": "2026-12-12T05:25:34Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "a card style wordpress theme",
+   "slug": "bigfa--Coffin",
+   "stars": 31,
+   "tags": [],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "2.3.0"
   },
   {
    "author": "<a href=\"https://github.com/rm-rf-run\">rm-rf-run</a>",
