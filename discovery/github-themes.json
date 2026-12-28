@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-27T12:27:55Z",
+ "generated_at": "2026-12-28T15:17:39Z",
  "truncated": false,
  "themes": [
   {
@@ -128,7 +128,7 @@
    "requires_php": "7.4",
    "short_description": ":art: 一款基于WordPress开发的高颜值的自适应主题，支持白天与黑夜模式/无刷新加载/第三方登录等众多功能 | A high-value adaptive theme based on WordPress, supports light and dark modes, no refresh",
    "slug": "Licoy--wordpress-theme-puock",
-   "stars": 2980,
+   "stars": 2981,
    "tags": [
     "bootstrap",
     "chatgpt",
@@ -462,7 +462,7 @@
    "requires_php": "7.4",
    "short_description": ":art: Origami | 一个拥有许多强大功能，简洁，轻快的WordPress主题",
    "slug": "syfxlin--origami",
-   "stars": 402,
+   "stars": 401,
    "tags": [
     "origami",
     "php",
@@ -884,7 +884,7 @@
   {
    "slug": "DediData--fold",
    "name": "Fold",
-   "version": "5.35.3",
+   "version": "5.41.6",
    "author": "<a href=\"https://github.com/DediData\">DediData</a>",
    "author_profile": "https://github.com/DediData",
    "requires": "6.0",
@@ -892,12 +892,12 @@
    "requires_php": "7.4",
    "short_description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme ",
    "description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme including Business sites, WooCommerce powered site (eshop). Fold supports RTL (Right To Left) Direction which means it supports all languages and also RTL languages like Persian, Arabic",
-   "download_url": "https://github.com/DediData/fold/releases/download/v5.35.3/fold.zip",
+   "download_url": "https://github.com/DediData/fold/releases/download/v5.41.6/fold.zip",
    "homepage": "https://github.com/DediData/fold",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-27 12:26:11",
+   "last_updated": "2026-12-28 09:00:24",
    "tags": [
     "wordpress",
     "wordpress-site",
@@ -910,7 +910,7 @@
     "wordpress-theme"
    ],
    "stars": 103,
-   "pushed_at": "2026-12-27T12:26:11Z",
+   "pushed_at": "2026-12-28T09:00:24Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "main"
@@ -1553,33 +1553,6 @@
    "version": "1.0.0"
   },
   {
-   "author": "<a href=\"https://github.com/blockifywp\">blockifywp</a>",
-   "author_profile": "https://github.com/blockifywp",
-   "build": "tag-archive",
-   "default_branch": "main",
-   "description": "Blockify Theme",
-   "download_url": "https://codeload.github.com/blockifywp/theme/zip/refs/tags/v0.3.12",
-   "homepage": "https://github.com/blockifywp/theme",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2024-01-01 03:37:23",
-   "name": "Blockify",
-   "provider": "github",
-   "pushed_at": "2024-01-01T03:37:23Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Blockify Theme",
-   "slug": "blockifywp--theme",
-   "stars": 31,
-   "tags": [],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "0.3.12"
-  },
-  {
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
    "author_profile": "https://github.com/bigfa",
    "build": "tag-archive",
@@ -1605,6 +1578,33 @@
     "wordpress-theme"
    ],
    "version": "2.3.0"
+  },
+  {
+   "author": "<a href=\"https://github.com/blockifywp\">blockifywp</a>",
+   "author_profile": "https://github.com/blockifywp",
+   "build": "tag-archive",
+   "default_branch": "main",
+   "description": "Blockify Theme",
+   "download_url": "https://codeload.github.com/blockifywp/theme/zip/refs/tags/v0.3.12",
+   "homepage": "https://github.com/blockifywp/theme",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2024-01-01 03:37:23",
+   "name": "Blockify",
+   "provider": "github",
+   "pushed_at": "2024-01-01T03:37:23Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Blockify Theme",
+   "slug": "blockifywp--theme",
+   "stars": 31,
+   "tags": [],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "0.3.12"
   },
   {
    "author": "<a href=\"https://github.com/rm-rf-run\">rm-rf-run</a>",
