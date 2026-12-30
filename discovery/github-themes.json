@@ -1,19 +1,14 @@
 {
  "schema_version": 1,
  "source": "github-topic",
- "generated_at": "2026-12-29T14:22:22Z",
+ "generated_at": "2026-12-30T13:31:22Z",
  "truncated": false,
  "themes": [
   {
-   "slug": "solstice23--argon-theme",
-   "name": "argon",
-   "version": "1.3.5",
    "author": "<a href=\"https://github.com/solstice23\">solstice23</a>",
    "author_profile": "https://github.com/solstice23",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "📖 Argon - 一个轻盈、简洁的 WordPress 主题",
+   "build": "release-asset",
+   "default_branch": "master",
    "description": "📖 Argon - 一个轻盈、简洁的 WordPress 主题",
    "download_url": "https://github.com/solstice23/argon-theme/releases/download/v1.3.5/argon.zip",
    "homepage": "https://github.com/solstice23/argon-theme",
@@ -21,6 +16,14 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-29 09:18:22",
+   "name": "argon",
+   "provider": "github",
+   "pushed_at": "2026-12-29T09:18:22Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "📖 Argon - 一个轻盈、简洁的 WordPress 主题",
+   "slug": "solstice23--argon-theme",
+   "stars": 5611,
    "tags": [
     "argon",
     "argon-theme",
@@ -29,14 +32,11 @@
     "theme",
     "wordpress"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "stars": 5611,
-   "pushed_at": "2026-12-29T09:18:22Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "master"
+   "version": "1.3.5"
   },
   {
    "author": "<a href=\"https://github.com/mirai-mamori\">mirai-mamori</a>",
@@ -128,7 +128,7 @@
    "requires_php": "7.4",
    "short_description": ":art: 一款基于WordPress开发的高颜值的自适应主题，支持白天与黑夜模式/无刷新加载/第三方登录等众多功能 | A high-value adaptive theme based on WordPress, supports light and dark modes, no refresh",
    "slug": "Licoy--wordpress-theme-puock",
-   "stars": 2981,
+   "stars": 2980,
    "tags": [
     "bootstrap",
     "chatgpt",
@@ -174,7 +174,7 @@
    "requires_php": "7.4",
    "short_description": "WordPress 版 WebStack 导航主题 https://nav.iowen.cn",
    "slug": "owen0o0--WebStack",
-   "stars": 2496,
+   "stars": 2495,
    "tags": [
     "bookmark",
     "dao-hang",
@@ -403,25 +403,22 @@
    "version": "4.382.0"
   },
   {
+   "slug": "ColorlibHQ--Sparkling",
+   "name": "Sparkling",
+   "version": "2.7.4",
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
    "author_profile": "https://github.com/ColorlibHQ",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Free responsive WordPress blog, business and WooCommerce theme built on Bootstrap — full-width slider, four sidebar layouts and dozens of live Customi",
    "description": "Free responsive WordPress blog, business and WooCommerce theme built on Bootstrap — full-width slider, four sidebar layouts and dozens of live Customizer options.",
-   "download_url": "https://github.com/ColorlibHQ/Sparkling/releases/download/v2.7.2/sparkling.zip",
+   "download_url": "https://github.com/ColorlibHQ/Sparkling/releases/download/v2.7.4/sparkling.zip",
    "homepage": "https://github.com/ColorlibHQ/Sparkling",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-23 11:22:27",
-   "name": "Sparkling",
-   "provider": "github",
-   "pushed_at": "2026-12-23T11:22:27Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Free responsive WordPress blog, business and WooCommerce theme built on Bootstrap — full-width slider, four sidebar layouts and dozens of live Customi",
-   "slug": "ColorlibHQ--Sparkling",
-   "stars": 431,
+   "last_updated": "2026-12-29 15:33:16",
    "tags": [
     "blog-theme",
     "bootstrap",
@@ -437,11 +434,14 @@
     "wordpress",
     "wordpress-customizer"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "2.7.2"
+   "stars": 431,
+   "pushed_at": "2026-12-29T15:33:16Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/syfxlin\">syfxlin</a>",
@@ -536,25 +536,61 @@
    "version": "0.10.0"
   },
   {
+   "author": "<a href=\"https://github.com/Tetrakern\">Tetrakern</a>",
+   "author_profile": "https://github.com/Tetrakern",
+   "build": "release-asset",
+   "default_branch": "main",
+   "description": "A web fiction theme for WordPress.",
+   "download_url": "https://github.com/Tetrakern/fictioneer/releases/download/v5.35.4/fictioneer-v5.35.4.zip",
+   "homepage": "https://github.com/Tetrakern/fictioneer",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-19 20:24:31",
+   "name": "Fictioneer",
+   "provider": "github",
+   "pushed_at": "2026-12-19T20:24:31Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A web fiction theme for WordPress.",
+   "slug": "Tetrakern--fictioneer",
+   "stars": 198,
+   "tags": [
+    "creative-writing",
+    "epub",
+    "fanfiction",
+    "fiction",
+    "lightnovel",
+    "novel",
+    "php",
+    "theme",
+    "web-fiction",
+    "webnovel",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "5.35.4"
+  },
+  {
+   "slug": "puikinsh--Dazzling",
+   "name": "Dazzling",
+   "version": "2.3.2",
    "author": "<a href=\"https://github.com/puikinsh\">puikinsh</a>",
    "author_profile": "https://github.com/puikinsh",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Free, responsive flat design WordPress theme with WooCommerce and Jigoshop support, built on Bootstrap 3. Over 600,000 downloads on WordPress.org.",
    "description": "Free, responsive flat design WordPress theme with WooCommerce and Jigoshop support, built on Bootstrap 3. Over 600,000 downloads on WordPress.org.",
-   "download_url": "https://github.com/puikinsh/Dazzling/releases/download/v2.3.1/dazzling.zip",
+   "download_url": "https://github.com/puikinsh/Dazzling/releases/download/v2.3.2/dazzling.zip",
    "homepage": "https://github.com/puikinsh/Dazzling",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-21 08:10:10",
-   "name": "Dazzling",
-   "provider": "github",
-   "pushed_at": "2026-12-21T08:10:10Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Free, responsive flat design WordPress theme with WooCommerce and Jigoshop support, built on Bootstrap 3. Over 600,000 downloads on WordPress.org.",
-   "slug": "puikinsh--Dazzling",
-   "stars": 197,
+   "last_updated": "2026-12-29 15:32:39",
    "tags": [
     "blog",
     "blog-theme",
@@ -576,71 +612,32 @@
     "woocommerce-theme",
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "2.3.1"
-  },
-  {
-   "author": "<a href=\"https://github.com/Tetrakern\">Tetrakern</a>",
-   "author_profile": "https://github.com/Tetrakern",
-   "build": "release-asset",
-   "default_branch": "main",
-   "description": "A web fiction theme for WordPress.",
-   "download_url": "https://github.com/Tetrakern/fictioneer/releases/download/v5.35.4/fictioneer-v5.35.4.zip",
-   "homepage": "https://github.com/Tetrakern/fictioneer",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-19 20:24:31",
-   "name": "Fictioneer",
-   "provider": "github",
-   "pushed_at": "2026-12-19T20:24:31Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A web fiction theme for WordPress.",
-   "slug": "Tetrakern--fictioneer",
    "stars": 197,
-   "tags": [
-    "creative-writing",
-    "epub",
-    "fanfiction",
-    "fiction",
-    "lightnovel",
-    "novel",
-    "php",
-    "theme",
-    "web-fiction",
-    "webnovel",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "5.35.4"
+   "pushed_at": "2026-12-29T15:32:39Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
+   "slug": "michaelliunsky--niRvana-theme",
+   "name": "niRvana",
+   "version": "6.1.0",
    "author": "<a href=\"https://github.com/michaelliunsky\">michaelliunsky</a>",
    "author_profile": "https://github.com/michaelliunsky",
-   "build": "release-asset",
-   "default_branch": "main",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "📖 niRvana · 轻拟物WordPress主题",
    "description": "📖 niRvana · 轻拟物WordPress主题",
    "download_url": "https://github.com/michaelliunsky/niRvana-theme/releases/download/v6.1.0/niRvana-6.1.0.zip",
    "homepage": "https://github.com/michaelliunsky/niRvana-theme",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-13 11:27:48",
-   "name": "niRvana",
-   "provider": "github",
-   "pushed_at": "2026-12-13T11:27:48Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "📖 niRvana · 轻拟物WordPress主题",
-   "slug": "michaelliunsky--niRvana-theme",
-   "stars": 179,
+   "last_updated": "2026-12-30 13:20:18",
    "tags": [
     "ajax",
     "nirvana",
@@ -648,11 +645,14 @@
     "theme",
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "6.1.0"
+   "stars": 179,
+   "pushed_at": "2026-12-30T13:20:18Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "main"
   },
   {
    "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
@@ -682,33 +682,33 @@
    "version": "6.1.0"
   },
   {
+   "slug": "ColorlibHQ--Activello",
+   "name": "Activello",
+   "version": "1.7.2",
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
    "author_profile": "https://github.com/ColorlibHQ",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "WordPress Bootstrap blog theme with doeznes of options using WordPress Customizer",
    "description": "WordPress Bootstrap blog theme with doeznes of options using WordPress Customizer",
-   "download_url": "https://github.com/ColorlibHQ/Activello/releases/download/v1.7.1/activello.zip",
+   "download_url": "https://github.com/ColorlibHQ/Activello/releases/download/v1.7.2/activello.zip",
    "homepage": "https://github.com/ColorlibHQ/Activello",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-21 08:10:03",
-   "name": "Activello",
-   "provider": "github",
-   "pushed_at": "2026-12-21T08:10:03Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "WordPress Bootstrap blog theme with doeznes of options using WordPress Customizer",
-   "slug": "ColorlibHQ--Activello",
-   "stars": 163,
+   "last_updated": "2026-12-29 15:32:39",
    "tags": [
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "1.7.1"
+   "stars": 163,
+   "pushed_at": "2026-12-29T15:32:39Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/thewirelessguy\">thewirelessguy</a>",
@@ -884,7 +884,7 @@
   {
    "slug": "DediData--fold",
    "name": "Fold",
-   "version": "5.55.5",
+   "version": "5.61.4",
    "author": "<a href=\"https://github.com/DediData\">DediData</a>",
    "author_profile": "https://github.com/DediData",
    "requires": "6.0",
@@ -892,12 +892,12 @@
    "requires_php": "7.4",
    "short_description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme ",
    "description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme including Business sites, WooCommerce powered site (eshop). Fold supports RTL (Right To Left) Direction which means it supports all languages and also RTL languages like Persian, Arabic",
-   "download_url": "https://github.com/DediData/fold/releases/download/v5.55.5/fold.zip",
+   "download_url": "https://github.com/DediData/fold/releases/download/v5.61.4/fold.zip",
    "homepage": "https://github.com/DediData/fold",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-29 13:24:59",
+   "last_updated": "2026-12-30 08:25:21",
    "tags": [
     "wordpress",
     "wordpress-site",
@@ -910,7 +910,7 @@
     "wordpress-theme"
    ],
    "stars": 103,
-   "pushed_at": "2026-12-29T13:24:59Z",
+   "pushed_at": "2026-12-30T08:25:21Z",
    "provider": "github",
    "build": "release-asset",
    "default_branch": "main"
@@ -1109,45 +1109,6 @@
    "version": "1.3.7"
   },
   {
-   "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
-   "author_profile": "https://github.com/ColorlibHQ",
-   "build": "release-asset",
-   "default_branch": "master",
-   "description": "Free responsive WordPress travel and blogging theme — full-width featured post slider, left/right sidebar layouts, WooCommerce ready and a jQuery-free front end.",
-   "download_url": "https://github.com/ColorlibHQ/Travelify/releases/download/v3.2.1/travelify.zip",
-   "homepage": "https://github.com/ColorlibHQ/Travelify",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-21 08:10:27",
-   "name": "Travelify",
-   "provider": "github",
-   "pushed_at": "2026-12-21T08:10:27Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Free responsive WordPress travel and blogging theme — full-width featured post slider, left/right sidebar layouts, WooCommerce ready and a jQuery-free",
-   "slug": "ColorlibHQ--Travelify",
-   "stars": 70,
-   "tags": [
-    "blog-theme",
-    "colorlib",
-    "free-wordpress-theme",
-    "gpl",
-    "php",
-    "responsive-design",
-    "theme",
-    "travel-theme",
-    "woocommerce",
-    "wordpress",
-    "wordpress-customizer"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "3.2.1"
-  },
-  {
    "author": "<a href=\"https://github.com/siteorigin\">siteorigin</a>",
    "author_profile": "https://github.com/siteorigin",
    "build": "tag-archive",
@@ -1182,34 +1143,73 @@
    "version": "1.20.33"
   },
   {
+   "slug": "ColorlibHQ--Travelify",
+   "name": "Travelify",
+   "version": "3.2.2",
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
    "author_profile": "https://github.com/ColorlibHQ",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Free responsive WordPress travel and blogging theme — full-width featured post slider, left/right sidebar layouts, WooCommerce ready and a jQuery-free",
+   "description": "Free responsive WordPress travel and blogging theme — full-width featured post slider, left/right sidebar layouts, WooCommerce ready and a jQuery-free front end.",
+   "download_url": "https://github.com/ColorlibHQ/Travelify/releases/download/v3.2.2/travelify.zip",
+   "homepage": "https://github.com/ColorlibHQ/Travelify",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-29 15:33:19",
+   "tags": [
+    "blog-theme",
+    "colorlib",
+    "free-wordpress-theme",
+    "gpl",
+    "php",
+    "responsive-design",
+    "theme",
+    "travel-theme",
+    "woocommerce",
+    "wordpress",
+    "wordpress-customizer"
+   ],
+   "topics": [
+    "wordpress-theme"
+   ],
+   "stars": 70,
+   "pushed_at": "2026-12-29T15:33:19Z",
+   "provider": "github",
    "build": "release-asset",
-   "default_branch": "master",
+   "default_branch": "master"
+  },
+  {
+   "slug": "ColorlibHQ--shapely",
+   "name": "Shapely",
+   "version": "1.4.0",
+   "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
+   "author_profile": "https://github.com/ColorlibHQ",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Free multipurpose WordPress theme built using Bootstrap",
    "description": "Free multipurpose WordPress theme built using Bootstrap",
-   "download_url": "https://github.com/ColorlibHQ/shapely/releases/download/v1.3.8/shapely.zip",
+   "download_url": "https://github.com/ColorlibHQ/shapely/releases/download/v1.4.0/shapely.zip",
    "homepage": "https://github.com/ColorlibHQ/shapely",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-21 08:10:19",
-   "name": "Shapely",
-   "provider": "github",
-   "pushed_at": "2026-12-21T08:10:19Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Free multipurpose WordPress theme built using Bootstrap",
-   "slug": "ColorlibHQ--shapely",
-   "stars": 67,
+   "last_updated": "2026-12-30 07:37:04",
    "tags": [
     "portfolio",
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "1.3.8"
+   "stars": 67,
+   "pushed_at": "2026-12-30T07:37:04Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/braginteractive\">braginteractive</a>",
@@ -1304,60 +1304,33 @@
    "version": "3.0.5"
   },
   {
+   "slug": "ColorlibHQ--illdy",
+   "name": "Illdy",
+   "version": "2.4.2",
    "author": "<a href=\"https://github.com/ColorlibHQ\">ColorlibHQ</a>",
    "author_profile": "https://github.com/ColorlibHQ",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Illdy is a free one page WordPress business theme with a minimal design",
    "description": "Illdy is a free one page WordPress business theme with a minimal design",
-   "download_url": "https://github.com/ColorlibHQ/illdy/releases/download/v2.4.1/illdy.zip",
+   "download_url": "https://github.com/ColorlibHQ/illdy/releases/download/v2.4.2/illdy.zip",
    "homepage": "https://github.com/ColorlibHQ/illdy",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-21 08:10:11",
-   "name": "Illdy",
-   "provider": "github",
-   "pushed_at": "2026-12-21T08:10:11Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Illdy is a free one page WordPress business theme with a minimal design",
-   "slug": "ColorlibHQ--illdy",
-   "stars": 45,
+   "last_updated": "2026-12-29 15:32:49",
    "tags": [
     "wordpress"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "2.4.1"
-  },
-  {
-   "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
-   "author_profile": "https://github.com/bigfa",
-   "build": "tag-archive",
-   "default_branch": "develop",
-   "description": "✏️ wordpress theme for blogger",
-   "download_url": "https://codeload.github.com/bigfa/hera/zip/refs/tags/v0.4.0",
-   "homepage": "https://github.com/bigfa/hera",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-12 04:12:31",
-   "name": "Hera",
+   "stars": 45,
+   "pushed_at": "2026-12-29T15:32:49Z",
    "provider": "github",
-   "pushed_at": "2026-12-12T04:12:31Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "✏️ wordpress theme for blogger",
-   "slug": "bigfa--hera",
-   "stars": 41,
-   "tags": [],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "0.4.0"
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
    "author": "<a href=\"https://github.com/sdg32\">sdg32</a>",
@@ -1387,6 +1360,33 @@
     "wordpress-theme"
    ],
    "version": "1.2.0"
+  },
+  {
+   "author": "<a href=\"https://github.com/bigfa\">bigfa</a>",
+   "author_profile": "https://github.com/bigfa",
+   "build": "tag-archive",
+   "default_branch": "develop",
+   "description": "✏️ wordpress theme for blogger",
+   "download_url": "https://codeload.github.com/bigfa/hera/zip/refs/tags/v0.4.0",
+   "homepage": "https://github.com/bigfa/hera",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-12 04:12:31",
+   "name": "Hera",
+   "provider": "github",
+   "pushed_at": "2026-12-12T04:12:31Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "✏️ wordpress theme for blogger",
+   "slug": "bigfa--hera",
+   "stars": 41,
+   "tags": [],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "0.4.0"
   },
   {
    "author": "<a href=\"https://github.com/pixelgrade\">pixelgrade</a>",
@@ -1638,25 +1638,22 @@
    "version": "1.0.0"
   },
   {
+   "slug": "vapvarun--buddyx",
+   "name": "BuddyX",
+   "version": "5.3.3",
    "author": "<a href=\"https://github.com/vapvarun\">vapvarun</a>",
    "author_profile": "https://github.com/vapvarun",
-   "build": "release-asset",
-   "default_branch": "master",
+   "requires": "6.0",
+   "tested": "6.7",
+   "requires_php": "7.4",
+   "short_description": "Free Theme for BuddyPress, LearnDash, LifterLMS, LearnPress, TutorLMS & BuddyBoss Platform - BuddyX ( AVAILABLE AT WORDPRESS.ORG )",
    "description": "Free Theme for BuddyPress, LearnDash, LifterLMS, LearnPress, TutorLMS & BuddyBoss Platform - BuddyX ( AVAILABLE AT WORDPRESS.ORG )",
-   "download_url": "https://github.com/vapvarun/buddyx/releases/download/v5.3.2/buddyx-5.3.2.zip",
+   "download_url": "https://github.com/vapvarun/buddyx/releases/download/v5.3.3/buddyx-5.3.3.zip",
    "homepage": "https://github.com/vapvarun/buddyx",
    "icons": {
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
-   "last_updated": "2026-12-10 09:44:53",
-   "name": "BuddyX",
-   "provider": "github",
-   "pushed_at": "2026-12-10T09:44:53Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "Free Theme for BuddyPress, LearnDash, LifterLMS, LearnPress, TutorLMS & BuddyBoss Platform - BuddyX ( AVAILABLE AT WORDPRESS.ORG )",
-   "slug": "vapvarun--buddyx",
-   "stars": 29,
+   "last_updated": "2026-12-30 09:55:44",
    "tags": [
     "2021",
     "buddyboss-platform",
@@ -1667,22 +1664,20 @@
     "lifterlms",
     "tutorlms"
    ],
-   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "version": "5.3.2"
+   "stars": 29,
+   "pushed_at": "2026-12-30T09:55:44Z",
+   "provider": "github",
+   "build": "release-asset",
+   "default_branch": "master"
   },
   {
-   "slug": "jdmdigital--bootplate",
-   "name": "Bootplate",
-   "version": "1.9.0",
    "author": "<a href=\"https://github.com/jdmdigital\">jdmdigital</a>",
    "author_profile": "https://github.com/jdmdigital",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "Wicked-fast, mobile-first, Bootstrap 4 theme framework for building awesome WordPress websites.",
+   "build": "tag-archive",
+   "default_branch": "master",
    "description": "Wicked-fast, mobile-first, Bootstrap 4 theme framework for building awesome WordPress websites.",
    "download_url": "https://codeload.github.com/jdmdigital/bootplate/zip/refs/tags/1.9",
    "homepage": "https://github.com/jdmdigital/bootplate",
@@ -1690,18 +1685,23 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-28 18:13:30",
+   "name": "Bootplate",
+   "provider": "github",
+   "pushed_at": "2026-12-28T18:13:30Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Wicked-fast, mobile-first, Bootstrap 4 theme framework for building awesome WordPress websites.",
+   "slug": "jdmdigital--bootplate",
+   "stars": 29,
    "tags": [
     "bootstrap3",
     "bootstrap4"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "stars": 29,
-   "pushed_at": "2026-12-28T18:13:30Z",
-   "provider": "github",
-   "build": "tag-archive",
-   "default_branch": "master"
+   "version": "1.9.0"
   },
   {
    "author": "<a href=\"https://github.com/AvanamOrg\">AvanamOrg</a>",
@@ -1837,6 +1837,37 @@
    "version": "1.3.0"
   },
   {
+   "author": "<a href=\"https://github.com/JackFurby\">JackFurby</a>",
+   "author_profile": "https://github.com/JackFurby",
+   "build": "release-asset",
+   "default_branch": "master",
+   "description": "A simple WordPress theme for scout based websites with full-site editing support",
+   "download_url": "https://github.com/JackFurby/Bootscout-theme/releases/download/3.1/Bootscout-theme-3.1.zip",
+   "homepage": "https://github.com/JackFurby/Bootscout-theme",
+   "icons": {
+    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
+   },
+   "last_updated": "2026-12-23 12:49:00",
+   "name": "Bootscout-theme",
+   "provider": "github",
+   "pushed_at": "2026-12-23T12:49:00Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "A simple WordPress theme for scout based websites with full-site editing support",
+   "slug": "JackFurby--Bootscout-theme",
+   "stars": 24,
+   "tags": [
+    "scouting",
+    "uk-scouts",
+    "wordpress"
+   ],
+   "tested": "6.7",
+   "topics": [
+    "wordpress-theme"
+   ],
+   "version": "3.1.0"
+  },
+  {
    "author": "<a href=\"https://github.com/Rodgath\">Rodgath</a>",
    "author_profile": "https://github.com/Rodgath",
    "build": "tag-archive",
@@ -1910,37 +1941,6 @@
     "wordpress-theme"
    ],
    "version": "1.0.2"
-  },
-  {
-   "author": "<a href=\"https://github.com/JackFurby\">JackFurby</a>",
-   "author_profile": "https://github.com/JackFurby",
-   "build": "release-asset",
-   "default_branch": "master",
-   "description": "A simple WordPress theme for scout based websites with full-site editing support",
-   "download_url": "https://github.com/JackFurby/Bootscout-theme/releases/download/3.1/Bootscout-theme-3.1.zip",
-   "homepage": "https://github.com/JackFurby/Bootscout-theme",
-   "icons": {
-    "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
-   },
-   "last_updated": "2026-12-23 12:49:00",
-   "name": "Bootscout-theme",
-   "provider": "github",
-   "pushed_at": "2026-12-23T12:49:00Z",
-   "requires": "6.0",
-   "requires_php": "7.4",
-   "short_description": "A simple WordPress theme for scout based websites with full-site editing support",
-   "slug": "JackFurby--Bootscout-theme",
-   "stars": 23,
-   "tags": [
-    "scouting",
-    "uk-scouts",
-    "wordpress"
-   ],
-   "tested": "6.7",
-   "topics": [
-    "wordpress-theme"
-   ],
-   "version": "3.1.0"
   },
   {
    "author": "<a href=\"https://github.com/mustafauysal\">mustafauysal</a>",
@@ -2037,15 +2037,10 @@
    "version": "2.7.1"
   },
   {
-   "slug": "Rundiz-WP--bootstrap-basic",
-   "name": "Bootstrap Basic",
-   "version": "1.3.11",
    "author": "<a href=\"https://github.com/Rundiz-WP\">Rundiz-WP</a>",
    "author_profile": "https://github.com/Rundiz-WP",
-   "requires": "6.0",
-   "tested": "6.7",
-   "requires_php": "7.4",
-   "short_description": "Bootstrap 3 css framework theme for wordpress. For theme developer can start build their theme very fast. To download for use with your project, pleas",
+   "build": "release-asset",
+   "default_branch": "master",
    "description": "Bootstrap 3 css framework theme for wordpress. For theme developer can start build their theme very fast. To download for use with your project, please go to wordpress.org themes page in the link.",
    "download_url": "https://github.com/Rundiz-WP/bootstrap-basic/releases/download/1.3.11/bootstrap-basic.v1.3.11.zip",
    "homepage": "https://github.com/Rundiz-WP/bootstrap-basic",
@@ -2053,18 +2048,23 @@
     "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
    },
    "last_updated": "2026-12-29 12:44:17",
+   "name": "Bootstrap Basic",
+   "provider": "github",
+   "pushed_at": "2026-12-29T12:44:17Z",
+   "requires": "6.0",
+   "requires_php": "7.4",
+   "short_description": "Bootstrap 3 css framework theme for wordpress. For theme developer can start build their theme very fast. To download for use with your project, pleas",
+   "slug": "Rundiz-WP--bootstrap-basic",
+   "stars": 21,
    "tags": [
     "bootstrap3",
     "wordpress-starter-theme"
    ],
+   "tested": "6.7",
    "topics": [
     "wordpress-theme"
    ],
-   "stars": 21,
-   "pushed_at": "2026-12-29T12:44:17Z",
-   "provider": "github",
-   "build": "release-asset",
-   "default_branch": "master"
+   "version": "1.3.11"
   },
   {
    "author": "<a href=\"https://github.com/wpsf\">wpsf</a>",
