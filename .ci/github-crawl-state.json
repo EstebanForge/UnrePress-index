@@ -404,7 +404,7 @@
   },
   "alleyinteractive/mantle": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T04:01:05Z"
+   "pushed_at": "2026-12-31T04:01:00Z"
   },
   "alleyinteractive/meta-inspector": {
    "entry": {
@@ -458,10 +458,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-25 22:18:45",
+    "last_updated": "2026-12-31 02:58:49",
     "name": "Alleyvate",
     "provider": "github",
-    "pushed_at": "2026-12-25T22:18:45Z",
+    "pushed_at": "2026-12-31T02:58:49Z",
     "requires": "6.2",
     "requires_php": "7.4",
     "short_description": "Defaults for WordPress sites by Alley.",
@@ -476,7 +476,7 @@
     ],
     "version": "3.14.0"
    },
-   "pushed_at": "2026-12-25T22:18:45Z"
+   "pushed_at": "2026-12-31T02:58:49Z"
   },
   "alleyinteractive/wp-asset-manager": {
    "entry": {
@@ -662,7 +662,7 @@
   },
   "ash1234567ii/edd-bulk-cart-flow": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-30T07:40:25Z"
+   "pushed_at": "2026-12-31T10:18:22Z"
   },
   "ashhitch/wp-graphql-send-mail": {
    "excluded": "composer-without-vendor",
@@ -808,10 +808,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 13:19:35",
+    "last_updated": "2026-12-31 13:30:29",
     "name": "Jetpack by WordPress.com",
     "provider": "github",
-    "pushed_at": "2026-12-30T13:19:35Z",
+    "pushed_at": "2026-12-31T13:30:29Z",
     "requires": "5.5",
     "requires_php": "5.6",
     "short_description": "Security, performance, marketing, and design tools \u2014 Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your tr",
@@ -831,7 +831,7 @@
     ],
     "version": "9.3.2"
    },
-   "pushed_at": "2026-12-30T13:19:35Z"
+   "pushed_at": "2026-12-31T13:30:29Z"
   },
   "automattic/legacy-redirector": {
    "excluded": "composer-without-vendor",
@@ -843,7 +843,7 @@
   },
   "automattic/liveblog": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-28T23:48:04Z"
+   "pushed_at": "2026-12-30T13:32:11Z"
   },
   "automattic/maintenance-mode-wp": {
    "excluded": "composer-without-vendor",
@@ -908,7 +908,7 @@
   },
   "automattic/sensei": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T20:11:09Z"
+   "pushed_at": "2026-12-31T13:40:50Z"
   },
   "automattic/syndication": {
    "excluded": "composer-without-vendor",
@@ -991,11 +991,11 @@
   },
   "automattic/wordpress-activitypub": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:24:30Z"
+   "pushed_at": "2026-12-30T15:38:12Z"
   },
   "automattic/wordpress-atmosphere": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-27T09:09:39Z"
+   "pushed_at": "2026-12-31T09:04:28Z"
   },
   "automattic/zoninator": {
    "excluded": "composer-without-vendor",
@@ -1083,15 +1083,15 @@
     "build": "tag-archive",
     "default_branch": "develop",
     "description": "Take control of the cron events on your WordPress website or WooCommerce store",
-    "download_url": "https://codeload.github.com/awesomemotive/wp-crontrol/zip/refs/tags/2.0.2",
+    "download_url": "https://codeload.github.com/awesomemotive/wp-crontrol/zip/refs/tags/2.1.0",
     "homepage": "https://github.com/awesomemotive/wp-crontrol",
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-21 14:01:06",
+    "last_updated": "2026-12-30 14:30:04",
     "name": "WP Crontrol",
     "provider": "github",
-    "pushed_at": "2026-12-21T14:01:06Z",
+    "pushed_at": "2026-12-30T14:30:04Z",
     "requires": "6.6",
     "requires_php": "7.4",
     "short_description": "Take control of the cron events on your WordPress website or WooCommerce store",
@@ -1107,9 +1107,9 @@
     "topics": [
      "wordpress-plugin"
     ],
-    "version": "2.0.2"
+    "version": "2.1.0"
    },
-   "pushed_at": "2026-12-21T14:01:06Z"
+   "pushed_at": "2026-12-30T14:30:04Z"
   },
   "awesomemotive/wp-mail-logging": {
    "excluded": "composer-without-vendor",
@@ -1131,10 +1131,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-29 14:43:01",
+    "last_updated": "2026-12-30 14:24:46",
     "name": "Vibe AI \u2013 Connect Your Site to Claude, ChatGPT & AI Assistants",
     "provider": "github",
-    "pushed_at": "2026-12-29T14:43:01Z",
+    "pushed_at": "2026-12-30T14:24:46Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "WPVibe \u2014 MCP server plugin for WordPress. Connect Claude, ChatGPT, Cursor, Windsurf and any MCP-compatible AI client to your self-hosted WordPress sit",
@@ -1161,11 +1161,11 @@
     ],
     "version": "1.5.1"
    },
-   "pushed_at": "2026-12-29T14:43:01Z"
+   "pushed_at": "2026-12-30T14:24:46Z"
   },
   "awsmin/embed-any-documents": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-17T04:24:05Z"
+   "pushed_at": "2026-12-31T08:37:24Z"
   },
   "awsmin/wp-job-openings": {
    "excluded": "composer-without-vendor",
@@ -1177,7 +1177,7 @@
   },
   "axewp/wp-graphql-headless-login": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-24T07:35:40Z"
+   "pushed_at": "2026-12-31T04:58:54Z"
   },
   "ayecode/geodirectory": {
    "entry": {
@@ -1186,15 +1186,15 @@
     "build": "tag-archive",
     "default_branch": "master",
     "description": "GeoDirectory is the leading Directory Plugin for WordPress. Compatible with Gutenberg and the most popular page builders such as Elementor, Oxygen, Beaver Builder and Divi. GeoDirectory is the only solution for WordPress that can scale to millions of listings and high traffic.",
-    "download_url": "https://codeload.github.com/AyeCode/geodirectory/zip/refs/tags/2.8.213",
+    "download_url": "https://codeload.github.com/AyeCode/geodirectory/zip/refs/tags/2.8.214",
     "homepage": "https://github.com/AyeCode/geodirectory",
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-29 08:44:10",
+    "last_updated": "2026-12-31 06:44:20",
     "name": "GeoDirectory",
     "provider": "github",
-    "pushed_at": "2026-12-29T08:44:10Z",
+    "pushed_at": "2026-12-31T06:44:20Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "GeoDirectory is the leading Directory Plugin for WordPress. Compatible with Gutenberg and the most popular page builders such as Elementor, Oxygen, Be",
@@ -1209,9 +1209,9 @@
     "topics": [
      "wordpress-plugin"
     ],
-    "version": "2.8.213"
+    "version": "2.8.214"
    },
-   "pushed_at": "2026-12-29T08:44:10Z"
+   "pushed_at": "2026-12-31T06:44:20Z"
   },
   "ayecode/invoicing": {
    "entry": {
@@ -1220,15 +1220,15 @@
     "build": "tag-archive",
     "default_branch": "master",
     "description": "GetPaid (Formerly the Invoicing plugin) is a lightweight Payments and Invoicing system for WordPress. It can be used to sell anything online via payment forms or buy now buttons that can be added to any landing page. It can also be used by freelancers to manage their Invoices or by 3rd party Themes and Plugins as their payment system. GeoDirectory currently uses GetPaid as its payment system",
-    "download_url": "https://codeload.github.com/AyeCode/invoicing/zip/refs/tags/2.8.70",
+    "download_url": "https://codeload.github.com/AyeCode/invoicing/zip/refs/tags/2.8.71",
     "homepage": "https://github.com/AyeCode/invoicing",
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-28 13:57:10",
+    "last_updated": "2026-12-30 15:18:34",
     "name": "GetPaid",
     "provider": "github",
-    "pushed_at": "2026-12-28T13:57:10Z",
+    "pushed_at": "2026-12-30T15:18:34Z",
     "requires": "6.0",
     "requires_php": "5.6",
     "short_description": "GetPaid (Formerly the Invoicing plugin) is a lightweight Payments and Invoicing system for WordPress. It can be used to sell anything online via payme",
@@ -1245,9 +1245,9 @@
     "topics": [
      "wordpress-plugin"
     ],
-    "version": "2.8.70"
+    "version": "2.8.71"
    },
-   "pushed_at": "2026-12-28T13:57:10Z"
+   "pushed_at": "2026-12-30T15:18:34Z"
   },
   "ayecode/userswp": {
    "excluded": "no-plugin-header",
@@ -1300,7 +1300,7 @@
   },
   "bbpress/bbpress": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T08:46:37Z"
+   "pushed_at": "2026-12-31T12:40:00Z"
   },
   "beapi/acf-options-for-polylang": {
    "excluded": "composer-without-vendor",
@@ -1338,10 +1338,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 11:33:16",
+    "last_updated": "2026-12-31 05:55:49",
     "name": "Static Site Exporter",
     "provider": "github",
-    "pushed_at": "2026-12-30T11:33:16Z",
+    "pushed_at": "2026-12-31T05:55:49Z",
     "requires": "6.4",
     "requires_php": "8.2",
     "short_description": "WordPress plugin to export posts, pages & metadata to Markdown + YAML for Jekyll, Hugo, or any static site generator",
@@ -1368,7 +1368,7 @@
     ],
     "version": "4.6.3"
    },
-   "pushed_at": "2026-12-30T11:33:16Z"
+   "pushed_at": "2026-12-31T05:55:49Z"
   },
   "benfiratkaya/wp-blog-theme": {
    "excluded": "no-tags-or-releases",
@@ -1380,7 +1380,7 @@
   },
   "bermfs/blockonomics-edd-wallet-gateway": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-30T08:51:15Z"
+   "pushed_at": "2026-12-31T11:47:07Z"
   },
   "bigcommerce/bigcommerce-for-wordpress": {
    "excluded": "no-plugin-header",
@@ -1851,7 +1851,7 @@
   },
   "braojosfalconjesus-afk/edd-subscription-cancel-confirmer": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-30T08:54:40Z"
+   "pushed_at": "2026-12-31T11:51:05Z"
   },
   "brettsmason/luxe": {
    "excluded": "composer-without-vendor",
@@ -1915,7 +1915,7 @@
   },
   "bu-ist/bu-section-editing": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-01T18:26:31Z"
+   "pushed_at": "2026-12-31T12:42:51Z"
   },
   "buddydev/mediapress": {
    "entry": {
@@ -2132,7 +2132,7 @@
   },
   "chethankumar1/ed-donation-drive": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-30T07:40:19Z"
+   "pushed_at": "2026-12-31T10:18:10Z"
   },
   "chriskthomas/author-child": {
    "excluded": "no-tags-or-releases",
@@ -2231,7 +2231,7 @@
   },
   "cloudinary/cloudinary_wordpress": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T13:19:53Z"
+   "pushed_at": "2026-12-31T03:58:50Z"
   },
   "cloudverve/wordpress-cloud-media-offloader-plugin": {
    "excluded": "composer-without-vendor",
@@ -2243,7 +2243,7 @@
   },
   "code4recovery/12-step-meeting-list": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T13:33:50Z"
+   "pushed_at": "2026-12-31T03:57:38Z"
   },
   "codeinwp/jadrowp": {
    "excluded": "composer-without-vendor",
@@ -2251,11 +2251,11 @@
   },
   "codeinwp/neve": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:15:05Z"
+   "pushed_at": "2026-12-31T12:55:07Z"
   },
   "codesnippetspro/code-snippets": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-30T12:49:24Z"
+   "pushed_at": "2026-12-31T13:36:07Z"
   },
   "codestag/stagtools": {
    "entry": {
@@ -2359,15 +2359,15 @@
     "build": "release-asset",
     "default_branch": "master",
     "description": "WordPress Bootstrap blog theme with doeznes of options using WordPress Customizer",
-    "download_url": "https://github.com/ColorlibHQ/Activello/releases/download/v1.7.2/activello.zip",
+    "download_url": "https://github.com/ColorlibHQ/Activello/releases/download/v1.8.0/activello.zip",
     "homepage": "https://github.com/ColorlibHQ/Activello",
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-29 15:32:39",
+    "last_updated": "2026-12-30 14:15:55",
     "name": "Activello",
     "provider": "github",
-    "pushed_at": "2026-12-29T15:32:39Z",
+    "pushed_at": "2026-12-30T14:15:55Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "WordPress Bootstrap blog theme with doeznes of options using WordPress Customizer",
@@ -2380,9 +2380,9 @@
     "topics": [
      "wordpress-theme"
     ],
-    "version": "1.7.2"
+    "version": "1.8.0"
    },
-   "pushed_at": "2026-12-29T15:32:39Z"
+   "pushed_at": "2026-12-30T14:15:55Z"
   },
   "colorlibhq/illdy": {
    "entry": {
@@ -2839,10 +2839,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 10:07:02",
+    "last_updated": "2026-12-31 11:10:23",
     "name": "OMGF",
     "provider": "github",
-    "pushed_at": "2026-12-30T10:07:02Z",
+    "pushed_at": "2026-12-31T11:10:23Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "OMGF automagically caches the Google Fonts used by your theme/plugins locally. No configuration (or brains) required!",
@@ -2862,7 +2862,7 @@
     ],
     "version": "6.5.2"
    },
-   "pushed_at": "2026-12-30T10:07:02Z"
+   "pushed_at": "2026-12-31T11:10:23Z"
   },
   "dannyvankooten/change-username": {
    "excluded": "composer-without-vendor",
@@ -2949,7 +2949,7 @@
   },
   "dcooney/instant-images": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-28T18:52:07Z"
+   "pushed_at": "2026-12-31T03:59:57Z"
   },
   "dcooney/wordpress-plugin-installer": {
    "excluded": "no-plugin-header",
@@ -2970,15 +2970,15 @@
     "build": "release-asset",
     "default_branch": "main",
     "description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme including Business sites, WooCommerce powered site (eshop). Fold supports RTL (Right To Left) Direction which means it supports all languages and also RTL languages like Persian, Arabic",
-    "download_url": "https://github.com/DediData/fold/releases/download/v5.61.4/fold.zip",
+    "download_url": "https://github.com/DediData/fold/releases/download/v5.62.0/fold.zip",
     "homepage": "https://github.com/DediData/fold",
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 08:25:21",
+    "last_updated": "2026-12-31 12:18:30",
     "name": "Fold",
     "provider": "github",
-    "pushed_at": "2026-12-30T08:25:21Z",
+    "pushed_at": "2026-12-31T12:18:30Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "WordPress Fold theme is an Advanced Responsive Theme, Multi Colors, Lightweight, Extendable and you can create any type of web sites using Fold theme ",
@@ -2996,9 +2996,9 @@
     "topics": [
      "wordpress-theme"
     ],
-    "version": "5.61.4"
+    "version": "5.62.0"
    },
-   "pushed_at": "2026-12-30T08:25:21Z"
+   "pushed_at": "2026-12-31T12:18:30Z"
   },
   "denpaya/poilive2d-kai": {
    "excluded": "no-tags-or-releases",
@@ -3078,7 +3078,7 @@
   },
   "discourse/wp-discourse": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T03:12:55Z"
+   "pushed_at": "2026-12-31T11:29:52Z"
   },
   "dmhendricks/wordpress-base-plugin": {
    "excluded": "composer-without-vendor",
@@ -3325,7 +3325,7 @@
   },
   "extra-chill/data-machine": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-30T13:27:29Z"
+   "pushed_at": "2026-12-30T23:06:49Z"
   },
   "f/gutenwright": {
    "entry": {
@@ -3373,7 +3373,7 @@
   },
   "fabiodalez-dev/faz-cookie-manager": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T18:41:01Z"
+   "pushed_at": "2026-12-31T13:38:53Z"
   },
   "factor1/better-rest-endpoints": {
    "excluded": "no-plugin-header",
@@ -3853,15 +3853,15 @@
     "build": "release-asset",
     "default_branch": "main",
     "description": "GoBuildWP (formerly WPPilot): WordPress MCP server & AI agent for Claude, ChatGPT, Antigravity, Cursor. Build and edit sites in Elementor and Gutenberg, run SEO, PageSpeed, safe updates, maintenance mode, redirects, backups and security, many sites via GoBuildWP Cloud. Human approval, undo, audit log. Free core; Pro adds WooCommerce and builders.",
-    "download_url": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp/releases/download/v1.27.1/gobuildwp.zip",
+    "download_url": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp/releases/download/v1.29.0/gobuildwp.zip",
     "homepage": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp",
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-29 17:44:41",
+    "last_updated": "2026-12-30 19:19:57",
     "name": "GoBuildWP",
     "provider": "github",
-    "pushed_at": "2026-12-29T17:44:41Z",
+    "pushed_at": "2026-12-30T19:19:57Z",
     "requires": "6.9",
     "requires_php": "8.0",
     "short_description": "GoBuildWP (formerly WPPilot): WordPress MCP server & AI agent for Claude, ChatGPT, Antigravity, Cursor. Build and edit sites in Elementor and Gutenber",
@@ -3892,9 +3892,9 @@
     "topics": [
      "wordpress-plugin"
     ],
-    "version": "1.27.1"
+    "version": "1.29.0"
    },
-   "pushed_at": "2026-12-29T17:44:41Z"
+   "pushed_at": "2026-12-30T19:19:57Z"
   },
   "gocodebox/lifterlms": {
    "entry": {
@@ -3908,15 +3908,15 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-18 20:59:07",
+    "last_updated": "2026-12-31 03:58:13",
     "name": "LifterLMS",
     "provider": "github",
-    "pushed_at": "2026-12-18T20:59:07Z",
+    "pushed_at": "2026-12-31T03:58:13Z",
     "requires": "5.9",
     "requires_php": "7.4",
     "short_description": "LifterLMS, a WordPress LMS Solution: Easily create, sell, and protect engaging online courses.",
     "slug": "gocodebox--lifterlms",
-    "stars": 212,
+    "stars": 213,
     "tags": [
      "elearning",
      "hacktoberfest",
@@ -3934,7 +3934,7 @@
     ],
     "version": "11.1.6"
    },
-   "pushed_at": "2026-12-18T20:59:07Z"
+   "pushed_at": "2026-12-31T03:58:13Z"
   },
   "godaddy-wordpress/coblocks": {
    "excluded": "composer-without-vendor",
@@ -3964,7 +3964,7 @@
     "requires_php": "7.4",
     "short_description": "Resell hosting, domains, and more right from your WordPress site.",
     "slug": "godaddy--wp-reseller-store",
-    "stars": 70,
+    "stars": 71,
     "tags": [
      "ecommerce",
      "godaddy",
@@ -4023,11 +4023,11 @@
   },
   "greenpeace/planet4-master-theme": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T09:47:10Z"
+   "pushed_at": "2026-12-31T04:00:08Z"
   },
   "groundhoggwp/groundhogg": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-25T17:43:00Z"
+   "pushed_at": "2026-12-30T20:56:28Z"
   },
   "gswggassd-collab/edd-software-licenses-mirror-synced": {
    "excluded": "no-tags-or-releases",
@@ -4137,7 +4137,7 @@
   },
   "hivepress/hivepress": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T23:32:11Z"
+   "pushed_at": "2026-12-31T03:02:26Z"
   },
   "hiwelo/raccoon-plugin": {
    "entry": {
@@ -4250,7 +4250,7 @@
   },
   "humanmade/aws-xray": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-17T14:29:39Z"
+   "pushed_at": "2026-12-30T20:27:29Z"
   },
   "humanmade/cavalcade": {
    "excluded": "composer-without-vendor",
@@ -4409,7 +4409,7 @@
   },
   "ibericode/koko-analytics": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-23T09:18:38Z"
+   "pushed_at": "2026-12-30T15:04:27Z"
   },
   "ibericode/mailchimp-for-wordpress": {
    "excluded": "composer-without-vendor",
@@ -4757,10 +4757,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-23 12:49:00",
+    "last_updated": "2026-12-31 03:59:53",
     "name": "Bootscout-theme",
     "provider": "github",
-    "pushed_at": "2026-12-23T12:49:00Z",
+    "pushed_at": "2026-12-31T03:59:53Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "A simple WordPress theme for scout based websites with full-site editing support",
@@ -4777,7 +4777,7 @@
     ],
     "version": "3.1.0"
    },
-   "pushed_at": "2026-12-23T12:49:00Z"
+   "pushed_at": "2026-12-31T03:59:53Z"
   },
   "jakemgold/github-release-posts-wordpress": {
    "excluded": "composer-without-vendor",
@@ -5124,7 +5124,7 @@
   },
   "jonimmswordpressdev/stratawp-seo": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T12:11:11Z"
+   "pushed_at": "2026-12-31T09:10:23Z"
   },
   "jonoalderson/edge-images": {
    "entry": {
@@ -5574,7 +5574,7 @@
   },
   "learnpress/learnpress": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T06:49:34Z"
+   "pushed_at": "2026-12-31T09:21:23Z"
   },
   "leocaoyvr/ilite": {
    "excluded": "no-tags-or-releases",
@@ -5627,11 +5627,11 @@
   },
   "lesterchan/wp-polls": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-24T08:24:45Z"
+   "pushed_at": "2026-12-30T15:36:18Z"
   },
   "lesterchan/wp-postratings": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-24T08:20:17Z"
+   "pushed_at": "2026-12-30T15:36:24Z"
   },
   "lesterchan/wp-postviews": {
    "excluded": "no-plugin-header",
@@ -5712,7 +5712,7 @@
   },
   "liedekef/events-made-easy": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-29T10:09:34Z"
+   "pushed_at": "2026-12-30T13:57:03Z"
   },
   "lightspeedwp/lsx": {
    "excluded": "composer-without-vendor",
@@ -5720,11 +5720,11 @@
   },
   "likecoin/likecoin-wordpress": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-20T15:45:26Z"
+   "pushed_at": "2026-12-31T04:02:24Z"
   },
   "limentertainment/xtra-wordpress-theme-editor": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-30T08:53:24Z"
+   "pushed_at": "2026-12-31T11:49:34Z"
   },
   "limileo/l-talk": {
    "excluded": "no-tags-or-releases",
@@ -6036,7 +6036,7 @@
   },
   "mailpoet/mailpoet": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-30T10:23:51Z"
+   "pushed_at": "2026-12-31T13:04:59Z"
   },
   "mainwp/mainwp": {
    "excluded": "composer-without-vendor",
@@ -6048,7 +6048,7 @@
   },
   "makeitworkpress/wp-components": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-22T16:16:59Z"
+   "pushed_at": "2026-12-30T23:26:36Z"
   },
   "makeitworkpress/wp-custom-fields": {
    "excluded": "no-tags-or-releases",
@@ -6068,7 +6068,7 @@
   },
   "marcusig/woocommerce-product-customizer": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-28T18:52:38Z"
+   "pushed_at": "2026-12-31T07:01:46Z"
   },
   "marcuskober/extending-gutenberg": {
    "excluded": "no-tags-or-releases",
@@ -6350,7 +6350,7 @@
   },
   "metabolism/wp-steroids": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-22T16:40:45Z"
+   "pushed_at": "2026-12-30T23:44:42Z"
   },
   "mibuthu/wp-event-list": {
    "excluded": "composer-without-vendor",
@@ -6368,10 +6368,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 13:20:18",
+    "last_updated": "2026-12-30 13:56:13",
     "name": "niRvana",
     "provider": "github",
-    "pushed_at": "2026-12-30T13:20:18Z",
+    "pushed_at": "2026-12-30T13:56:13Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "\ud83d\udcd6 niRvana \u00b7 \u8f7b\u62df\u7269WordPress\u4e3b\u9898",
@@ -6390,7 +6390,7 @@
     ],
     "version": "6.1.0"
    },
-   "pushed_at": "2026-12-30T13:20:18Z"
+   "pushed_at": "2026-12-30T13:56:13Z"
   },
   "michaelsoriano/barebones": {
    "excluded": "no-tags-or-releases",
@@ -6486,7 +6486,7 @@
   },
   "mihdan/cyr2lat": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-23T14:09:42Z"
+   "pushed_at": "2026-12-31T11:18:06Z"
   },
   "mihdan/mihdan-disable-aggressive-updates": {
    "excluded": "no-tags-or-releases",
@@ -6564,7 +6564,7 @@
     "requires_php": "7.4",
     "short_description": "A WordPress theme that is built with AI-assisted reading features, colorful, user-friendly, well-rounded, and rich in functionalities. Support Chinese",
     "slug": "mirai-mamori--Sakurairo",
-    "stars": 4092,
+    "stars": 4094,
     "tags": [
      "ai-assisted",
      "ai-assisted-reading",
@@ -6707,7 +6707,7 @@
   },
   "mr-stark69/wp-rocket-scanner": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-30T13:19:50Z"
+   "pushed_at": "2026-12-31T08:44:42Z"
   },
   "mralaminahamed/wp-dev-skills": {
    "excluded": "no-plugin-header",
@@ -6732,15 +6732,15 @@
     "build": "release-asset",
     "default_branch": "main",
     "description": "WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating your site. Availability depends on installed integrations and enabled tools.",
-    "download_url": "https://github.com/msrbuilds/elementor-mcp/releases/download/v3.25.0/emcp-tools-3.25.0.zip",
+    "download_url": "https://github.com/msrbuilds/elementor-mcp/releases/download/v3.25.1/emcp-tools-3.25.1.zip",
     "homepage": "https://github.com/msrbuilds/elementor-mcp",
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 00:06:23",
+    "last_updated": "2026-12-30 23:33:33",
     "name": "EMCP Tools",
     "provider": "github",
-    "pushed_at": "2026-12-30T00:06:23Z",
+    "pushed_at": "2026-12-30T23:33:33Z",
     "requires": "6.9",
     "requires_php": "8.1",
     "short_description": "WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating your site. Availability depends on",
@@ -6755,9 +6755,9 @@
     "topics": [
      "wordpress-plugin"
     ],
-    "version": "3.25.0"
+    "version": "3.25.1"
    },
-   "pushed_at": "2026-12-30T00:06:23Z"
+   "pushed_at": "2026-12-30T23:33:33Z"
   },
   "mtekk/breadcrumb-navxt": {
    "excluded": "composer-without-vendor",
@@ -6861,7 +6861,7 @@
   },
   "myparcelnl/woocommerce": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T01:57:03Z"
+   "pushed_at": "2026-12-31T01:52:07Z"
   },
   "nadimtuhin/facebook-request-throttle-wordpress-plugin": {
    "excluded": "composer-without-vendor",
@@ -7234,7 +7234,7 @@
   },
   "oaris-dev/diviops": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-27T12:06:49Z"
+   "pushed_at": "2026-12-31T01:25:09Z"
   },
   "ocean90/public-post-preview": {
    "excluded": "composer-without-vendor",
@@ -7361,7 +7361,7 @@
   },
   "openreceive/openreceive": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-30T08:32:20Z"
+   "pushed_at": "2026-12-31T00:31:55Z"
   },
   "optimocha/speed-booster-pack": {
    "excluded": "no-tags-or-releases",
@@ -7492,11 +7492,11 @@
   },
   "pantheon-systems/wp-native-php-sessions": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:08:27Z"
+   "pushed_at": "2026-12-30T13:39:38Z"
   },
   "pantheon-systems/wp-redis": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:07:48Z"
+   "pushed_at": "2026-12-30T14:20:45Z"
   },
   "pantheon-systems/wp-saml-auth": {
    "entry": {
@@ -7553,10 +7553,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 01:52:09",
+    "last_updated": "2026-12-31 01:52:21",
     "name": "Parse.ly",
     "provider": "github",
-    "pushed_at": "2026-12-30T01:52:09Z",
+    "pushed_at": "2026-12-31T01:52:21Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "The official WordPress plugin for Parse.ly - makes it a snap to add the required tracking code to enable Parse.ly on your WordPress site.",
@@ -7574,7 +7574,7 @@
     ],
     "version": "3.26.1"
    },
-   "pushed_at": "2026-12-30T01:52:09Z"
+   "pushed_at": "2026-12-31T01:52:21Z"
   },
   "perfectdotexe/wordpress-plugins-list": {
    "excluded": "no-tags-or-releases",
@@ -7880,7 +7880,7 @@
   },
   "plausible/wordpress": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T09:44:48Z"
+   "pushed_at": "2026-12-30T17:28:07Z"
   },
   "pluginkollektiv/antispam-bee": {
    "excluded": "composer-without-vendor",
@@ -7900,15 +7900,15 @@
   },
   "pluginkollektiv/statify": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T10:02:19Z"
+   "pushed_at": "2026-12-31T09:29:55Z"
   },
   "pmdevsolutions/flavian": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T14:54:03Z"
+   "pushed_at": "2026-12-31T05:37:53Z"
   },
   "pods-framework/pods": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-25T01:09:56Z"
+   "pushed_at": "2026-12-31T05:15:47Z"
   },
   "pods-framework/pods-beaver-builder-themer-add-on": {
    "excluded": "composer-without-vendor",
@@ -7963,7 +7963,7 @@
   },
   "popupmaker/popup-maker": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T09:47:55Z"
+   "pushed_at": "2026-12-31T04:00:47Z"
   },
   "postlight/wp-callisto-migrator": {
    "excluded": "no-tags-or-releases",
@@ -7975,7 +7975,7 @@
   },
   "poweredcache/powered-cache": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T11:59:25Z"
+   "pushed_at": "2026-12-31T03:59:53Z"
   },
   "prappo/wordpress-plugin-boilerplate": {
    "excluded": "composer-without-vendor",
@@ -8171,7 +8171,7 @@
   },
   "psalm/psalm-plugin-wordpress": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:04:01Z"
+   "pushed_at": "2026-12-31T10:06:56Z"
   },
   "psaux-it/nginx-fastcgi-cache-purge-and-preload": {
    "excluded": "composer-without-vendor",
@@ -8294,7 +8294,7 @@
   },
   "quizandsurveymaster/quiz_master_next": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:02:11Z"
+   "pushed_at": "2026-12-31T12:40:19Z"
   },
   "qwqdanchun/win10exp": {
    "entry": {
@@ -8496,7 +8496,7 @@
   },
   "rix4uni/wordpress-plugins": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-30T13:16:52Z"
+   "pushed_at": "2026-12-31T13:35:20Z"
   },
   "rm-rf-run/jasmine": {
    "entry": {
@@ -8775,7 +8775,7 @@
   },
   "roots/acorn": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T21:12:55Z"
+   "pushed_at": "2026-12-30T19:26:07Z"
   },
   "roots/allow-svg": {
    "excluded": "composer-without-vendor",
@@ -8795,7 +8795,7 @@
   },
   "roots/wp-stage-switcher": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T17:13:20Z"
+   "pushed_at": "2026-12-30T20:36:07Z"
   },
   "rtcamp/login-with-google": {
    "excluded": "composer-without-vendor",
@@ -8803,7 +8803,7 @@
   },
   "rtcamp/nginx-helper": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-11-18T07:32:52Z"
+   "pushed_at": "2026-12-30T18:43:58Z"
   },
   "rtcamp/rt-carousel": {
    "excluded": "composer-without-vendor",
@@ -9044,11 +9044,11 @@
   },
   "simply-static/simply-static": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-24T09:24:25Z"
+   "pushed_at": "2026-12-31T11:55:25Z"
   },
   "simplyrets/simplyretswp": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-28T19:42:59Z"
+   "pushed_at": "2026-12-30T23:51:23Z"
   },
   "sinanisler/github-to-wordpress-sync": {
    "entry": {
@@ -9163,7 +9163,7 @@
   },
   "siteorigin/siteorigin-panels": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T07:47:04Z"
+   "pushed_at": "2026-12-31T13:25:59Z"
   },
   "siteorigin/so-css": {
    "excluded": "no-plugin-header",
@@ -9224,7 +9224,7 @@
   },
   "skaut/skaut-google-drive-gallery": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-23T21:23:20Z"
+   "pushed_at": "2026-12-30T23:38:11Z"
   },
   "skykraken98931/xtra-rpocket-theme-editor": {
    "excluded": "no-tags-or-releases",
@@ -9286,7 +9286,7 @@
   },
   "solidbunch/starter-kit-theme": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-17T00:13:57Z"
+   "pushed_at": "2026-12-31T00:41:34Z"
   },
   "solstice23/argon-theme": {
    "entry": {
@@ -9748,7 +9748,7 @@
   },
   "swissspidy/disable-embeds": {
    "excluded": "no-tags-or-releases",
-   "pushed_at": "2026-12-15T10:42:18Z"
+   "pushed_at": "2026-12-31T03:59:04Z"
   },
   "swissspidy/performant-translations": {
    "excluded": "composer-without-vendor",
@@ -9760,7 +9760,7 @@
   },
   "swissspidy/voice-search": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T23:40:05Z"
+   "pushed_at": "2026-12-31T03:58:08Z"
   },
   "sy-records/aliyun-oss-wordpress": {
    "excluded": "no-plugin-header",
@@ -9858,7 +9858,7 @@
   },
   "tainacan/tainacan": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:22:10Z"
+   "pushed_at": "2026-12-31T13:18:19Z"
   },
   "taniarascia/startwordpress": {
    "excluded": "no-tags-or-releases",
@@ -10124,7 +10124,7 @@
   },
   "themefuse/brizy": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-21T09:53:17Z"
+   "pushed_at": "2026-12-31T04:01:36Z"
   },
   "themegrill/everest-forms": {
    "entry": {
@@ -10138,10 +10138,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 10:53:53",
+    "last_updated": "2026-12-31 08:42:13",
     "name": "Everest Forms",
     "provider": "github",
-    "pushed_at": "2026-12-30T10:53:53Z",
+    "pushed_at": "2026-12-31T08:42:13Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "A drag and drop form builder plugin to create powerful WordPress forms in minutes.",
@@ -10159,7 +10159,7 @@
     ],
     "version": "3.7.1"
    },
-   "pushed_at": "2026-12-30T10:53:53Z"
+   "pushed_at": "2026-12-31T08:42:13Z"
   },
   "themeist/i-recommend-this": {
    "entry": {
@@ -10616,11 +10616,11 @@
   },
   "ultimate-multisite/superdav-ai-agent": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T05:23:40Z"
+   "pushed_at": "2026-12-31T05:23:22Z"
   },
   "ultimate-multisite/ultimate-multisite": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T05:20:55Z"
+   "pushed_at": "2026-12-31T08:38:50Z"
   },
   "umutphp/wp-vulnerability-check": {
    "excluded": "composer-without-vendor",
@@ -10724,10 +10724,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-30 09:55:44",
+    "last_updated": "2026-12-31 06:14:34",
     "name": "BuddyX",
     "provider": "github",
-    "pushed_at": "2026-12-30T09:55:44Z",
+    "pushed_at": "2026-12-31T06:14:34Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "Free Theme for BuddyPress, LearnDash, LifterLMS, LearnPress, TutorLMS & BuddyBoss Platform - BuddyX ( AVAILABLE AT WORDPRESS.ORG )",
@@ -10749,7 +10749,7 @@
     ],
     "version": "5.3.3"
    },
-   "pushed_at": "2026-12-30T09:55:44Z"
+   "pushed_at": "2026-12-31T06:14:34Z"
   },
   "varunsridharan/woocommerce-role-based-price": {
    "entry": {
@@ -10789,11 +10789,11 @@
   },
   "vektor-inc/lightning": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-28T00:14:16Z"
+   "pushed_at": "2026-12-31T04:01:02Z"
   },
   "vektor-inc/vk-all-in-one-expansion-unit": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-25T13:41:43Z"
+   "pushed_at": "2026-12-31T03:58:27Z"
   },
   "verygoodplugins/fluent-crm-field-updated-trigger": {
    "entry": {
@@ -10985,7 +10985,7 @@
   },
   "wcpos/woocommerce-pos": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T09:01:24Z"
+   "pushed_at": "2026-12-31T09:01:14Z"
   },
   "wearenolte/lean-theme": {
    "excluded": "no-description",
@@ -10997,15 +10997,15 @@
   },
   "webberzone/better-search": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:06:22Z"
+   "pushed_at": "2026-12-31T08:33:54Z"
   },
   "webberzone/contextual-related-posts": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T19:16:29Z"
+   "pushed_at": "2026-12-31T12:27:05Z"
   },
   "webberzone/knowledgebase": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T06:59:57Z"
+   "pushed_at": "2026-12-31T12:04:07Z"
   },
   "webberzone/top-10": {
    "entry": {
@@ -11019,10 +11019,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-29 19:16:41",
+    "last_updated": "2026-12-31 04:36:28",
     "name": "WebberZone Top 10",
     "provider": "github",
-    "pushed_at": "2026-12-29T19:16:41Z",
+    "pushed_at": "2026-12-31T04:36:28Z",
     "requires": "6.8",
     "requires_php": "7.4",
     "short_description": "Top 10 - Popular Posts plugin for WordPress",
@@ -11040,7 +11040,7 @@
     ],
     "version": "4.8.0"
    },
-   "pushed_at": "2026-12-29T19:16:41Z"
+   "pushed_at": "2026-12-31T04:36:28Z"
   },
   "webdevstudios/benchpress": {
    "entry": {
@@ -11174,7 +11174,7 @@
   },
   "westonruter/syntax-highlighting-code-block": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-28T08:47:36Z"
+   "pushed_at": "2026-12-31T04:14:51Z"
   },
   "widdin/wp-bricks-elements": {
    "excluded": "no-tags-or-releases",
@@ -11196,10 +11196,10 @@
     "icons": {
      "default": "https://raw.githubusercontent.com/estebanforge/unrepress-index/main/assets/images/icon-256.webp"
     },
-    "last_updated": "2026-12-23 19:26:08",
+    "last_updated": "2026-12-31 12:37:38",
     "name": "Widget Options",
     "provider": "github",
-    "pushed_at": "2026-12-23T19:26:08Z",
+    "pushed_at": "2026-12-31T12:37:38Z",
     "requires": "6.0",
     "requires_php": "7.4",
     "short_description": "Additional Widget options for better widget control. Available on",
@@ -11216,7 +11216,7 @@
     ],
     "version": "3.7.2"
    },
-   "pushed_at": "2026-12-23T19:26:08Z"
+   "pushed_at": "2026-12-31T12:37:38Z"
   },
   "wielebenwir/commonsbooking": {
    "excluded": "composer-without-vendor",
@@ -11240,7 +11240,7 @@
   },
   "woocommerce/storefront": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-21T11:13:16Z"
+   "pushed_at": "2026-12-31T10:03:45Z"
   },
   "woocommerce/woocommerce-product-dependencies": {
    "entry": {
@@ -11378,23 +11378,23 @@
   },
   "wordpress/gutenberg": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:14:57Z"
+   "pushed_at": "2026-12-31T13:15:14Z"
   },
   "wordpress/openstation": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:28:06Z"
+   "pushed_at": "2026-12-31T03:13:29Z"
   },
   "wordpress/plugin-check": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T05:31:23Z"
+   "pushed_at": "2026-12-31T05:02:39Z"
   },
   "wordpress/presence-api": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-24T00:34:53Z"
+   "pushed_at": "2026-12-31T11:49:26Z"
   },
   "wordpress/smtp": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T16:40:58Z"
+   "pushed_at": "2026-12-31T10:05:06Z"
   },
   "wordpress/theme-check": {
    "excluded": "no-tags-or-releases",
@@ -11402,7 +11402,7 @@
   },
   "wordpress/two-factor": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T08:28:24Z"
+   "pushed_at": "2026-12-31T03:57:40Z"
   },
   "wordpress/wordpress-importer": {
    "excluded": "composer-without-vendor",
@@ -11410,7 +11410,7 @@
   },
   "wordpress/wp-feature-notifications": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T10:35:04Z"
+   "pushed_at": "2026-12-31T07:55:39Z"
   },
   "wp-autoplugin/hub2wp": {
    "entry": {
@@ -11605,7 +11605,7 @@
   },
   "wp-document-revisions/wp-document-revisions": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T07:29:57Z"
+   "pushed_at": "2026-12-30T23:51:16Z"
   },
   "wp-for-church/sermon-manager": {
    "excluded": "composer-without-vendor",
@@ -11613,7 +11613,7 @@
   },
   "wp-graphql/wp-graphql": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-29T21:29:47Z"
+   "pushed_at": "2026-12-30T19:09:37Z"
   },
   "wp-graphql/wp-graphql-jwt-authentication": {
    "entry": {
@@ -11665,7 +11665,7 @@
   },
   "wp-media/wp-rocket": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T12:00:15Z"
+   "pushed_at": "2026-12-31T10:21:07Z"
   },
   "wp-papi/papi": {
    "excluded": "composer-without-vendor",
@@ -11673,7 +11673,7 @@
   },
   "wp-slimstat/wp-slimstat": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T19:12:15Z"
+   "pushed_at": "2026-12-30T21:55:40Z"
   },
   "wp-statistics/wp-statistics": {
    "entry": {
@@ -11775,7 +11775,7 @@
   },
   "wpengine/wp-graphql-content-blocks": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T11:24:04Z"
+   "pushed_at": "2026-12-31T12:56:33Z"
   },
   "wpeventmanager/wp-event-manager": {
    "entry": {
@@ -11868,11 +11868,11 @@
   },
   "wpmanageninja/fluent-security": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T12:20:52Z"
+   "pushed_at": "2026-12-30T15:42:01Z"
   },
   "wpmanageninja/fluent-smtp": {
    "excluded": "no-plugin-header",
-   "pushed_at": "2026-12-30T13:19:12Z"
+   "pushed_at": "2026-12-30T15:45:28Z"
   },
   "wpmetabox/library": {
    "excluded": "no-tags-or-releases",
@@ -11892,7 +11892,7 @@
   },
   "wpmetabox/meta-box": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-29T08:37:19Z"
+   "pushed_at": "2026-12-31T10:39:24Z"
   },
   "wponion/wponion": {
    "excluded": "no-tags-or-releases",
@@ -12012,7 +12012,7 @@
   },
   "wpusermanager/wp-user-manager": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T06:29:59Z"
+   "pushed_at": "2026-12-31T13:09:50Z"
   },
   "wujiit/qiling": {
    "excluded": "no-tags-or-releases",
@@ -12032,7 +12032,7 @@
   },
   "xtendify/simple-calendar": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2026-12-30T13:07:10Z"
+   "pushed_at": "2026-12-31T13:11:45Z"
   },
   "xunhuweb/weixin-payments-for-woocommerce": {
    "excluded": "no-tags-or-releases",
@@ -12040,7 +12040,7 @@
   },
   "xwp/site-performance-tracker": {
    "excluded": "composer-without-vendor",
-   "pushed_at": "2025-04-16T15:29:07Z"
+   "pushed_at": "2026-12-31T03:30:59Z"
   },
   "xwp/stream": {
    "excluded": "composer-without-vendor",
